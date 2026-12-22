@@ -1,0 +1,159 @@
+{
+  "persona_id": "P03",
+  "questionnaire": "caso3_q4",
+  "ficha_sha256": "fce74bcea8396d34141130073045e0d51a90b1a93a7cc287bde8c1ed3989e921",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.829938+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Meus momentos favoritos nos jogos acontecem quando me perco sozinha em narrativas densas e universos cheios de segredos ocultos para desvendar no meu próprio ritmo."
+    },
+    "2": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Busco nos jogos um refúgio introspectivo e carregado de atmosfera emocional, longe de qualquer interação social ou barulho externo."
+    },
+    "3": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Diante de enigmas complexos ou desafios de sobrevivência, prefiro observar o cenário com paciência, anotar pistas no meu caderno e testar hipóteses sem recorrer a guias."
+    },
+    "4": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Valorizo muito análises aprofundadas da crítica especializada e ensaios que discutam a qualidade da escrita e da direção de arte antes de escolher minha próxima leitura ou jornada virtual."
+    },
+    "5": {
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Sinto uma forte atração por mundos misteriosos e contemplativos, onde o que está nas entrelinhas do cenário conta tanta história quanto o que é mostrado explicitamente."
+    },
+    "6": {
+      "order": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Costumo vasculhar cada canto remoto do mapa e ler todos os diários e fragmentos de história até sentir que compreendi todas as camadas daquele universo."
+    },
+    "7": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Como enxergo os jogos como uma extensão da literatura e do cinema de arte, priorizo obras autorais e independentes com forte identidade estética e narrativa."
+    },
+    "8": {
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Prefiro me dedicar a um único título por semanas em sessões noturnas longas e imersivas, mergulhando gradualmente naquele universo com total atenção."
+    },
+    "9": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Rejeito completamente qualquer modalidade multiplayer competitiva ou arenas de confronto frenético contra outras pessoas, pois quebram minha concentração e imersão."
+    },
+    "10": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Como tradutora e revisora, confio sempre em argumentos bem fundamentados e análises críticas que aprofundem os méritos narrativos e atmosféricos da obra."
+    },
+    "11": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Desconfio de jogos gratuitos com microtransações e não me importo de pagar o preço cheio no lançamento quando encontro uma obra autoral que promete uma experiência intimista e marcante."
+    },
+    "12": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Espero sempre descobrir obras singulares que expandam meu repertório artístico e desafiem minha capacidade de investigação de forma estritamente solitária."
+    }
+  },
+  "replay_string": "1:1,3,2,4!4;2:3,4,2,1!1;3:2,1,4,3;4:3,1,2,4!1,2,4;5:2,4,1,3!3;6:1,2,4,3;7:3,4,2,1!1;8:2,4,1,3!3;9:1,2,3,4!2,3,4;10:2,1,3,4!1,3,4;11:4,1,2,3!1,2,3;12:2,1,4,3!3"
+}

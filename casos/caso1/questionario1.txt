@@ -1,0 +1,83 @@
+### 1. Qual é o seu objetivo principal ao abrir um jogo?
+
+* **A)** Viver uma história marcante, com personagens profundos e reviravoltas.
+* **B)** Relaxar, desligar o cérebro e curtir um ritmo tranquilo ou repetitivo gostoso.
+* **C)** Superar desafios difíceis, testar reflexos/estratégia e sentir a adrenalina da vitória.
+* **D)** Experimentar sistemas criativos, construir, explorar ou descobrir coisas novas no seu próprio tempo.
+
+### 2. Qual tipo de ritmo de gameplay combina mais com você?
+
+* **A)** Ação rápida, responsiva e em tempo real (reflexos, movimentação, combate direto).
+* **B)** Tático ou por turnos, onde você pode pensar com calma e planejar cada movimento.
+* **C)** Progressivo e imersivo, misturando exploração, diálogos, gestão e momentos de tensão.
+* **D)** Dinâmico em sessões curtas ("só mais uma partida" / *runs*).
+
+### 3. Como você prefere lidar com a dificuldade e a frustração?
+
+* **A)** Gosto de jogos desafiadores (mesmo que exijam várias tentativas), desde que a derrota pareça justa.
+* **B)** Prefiro uma dificuldade equilibrada e ajustável; quero avançar sem travar por horas.
+* **C)** Quero algo mais acessível ou *cozy*, onde o foco seja a experiência e não o castigo.
+* **D)** Gosto de dificuldade emergente: o jogo fica difícil se eu arriscar demais ou tomar decisões ruins.
+
+### 4. Qual perspectiva de câmera você costuma curtir mais?
+
+* **A)** Primeira pessoa (imersão direta nos olhos do personagem).
+* **B)** Terceira pessoa (ver o personagem, o cenário ao redor e a coreografia da ação).
+* **C)** Visão isométrica / *top-down* / de cima (ótimo para estratégia, ação tática ou visão ampla).
+* **D)** 2D / *side-scroller* / plataforma (clássico, preciso ou artístico).
+
+### 5. Que tipo de ambientação ou tema te prende mais?
+
+* **A)** Fantasia medieval, sombria ou épica (espadas, magia, reinos, mitologia).
+* **B)** Ficção científica, *cyberpunk*, espaço ou pós-apocalíptico.
+* **C)** Realista, histórico, militar, esportivo ou do cotidiano/slice-of-life.
+* **D)** Surreal, psicológico, de terror, humor ácido ou estilizado/fora do comum.
+
+### 6. Qual o peso da narrativa e dos diálogos na sua experiência ideal?
+
+* **A)** Essencial: leio tudo, me importo com o *lore* e quero escolhas que impactem o mundo.
+* **B)** Importante como contexto, mas quero que o gameplay assuma o protagonismo na maior parte do tempo.
+* **C)** Leve ou ambiental: prefiro contar minha própria história ou entender o mundo pelos cenários e itens.
+* **D)** Dispensável: o que importa é a mecânica, a competição ou o fluxo do jogo.
+
+### 7. Como você enxerga o componente multiplayer?
+
+* **A)** Prefiro 100% *single-player* (meu ritmo, sem depender de ninguém).
+* **B)** Adoro *co-op* com amigos (trabalhar juntos contra o jogo).
+* **C)** Curto competitivo online / PvP (medir habilidade contra outros jogadores).
+* **D)** Tanto faz, desde que o modo principal que eu quero jogar funcione muito bem.
+
+### 8. Qual relação com tempo, planejamento e gerenciamento você prefere?
+
+* **A)** Quero entrar e jogar direto, sem menus complexos, árvores gigantes ou gerir recursos.
+* **B)** Gosto de montar *builds*, evoluir personagens, customizar equipamentos e otimizar.
+* **C)** Amo gerenciar bases, cidades, equipes, economias, rotas ou cadeias de produção.
+* **D)** Gosto de explorar livremente e descobrir o mundo sem ficar preso a *checklists* ou relógios.
+
+### 9. Qual estilo visual e sonoro costuma te conquistar mais?
+
+* **A)** Realismo de ponta ou direção de arte cinematográfica e grandiosa.
+* **B)** *Pixel art* caprichada, estilizado ou estética retrô com personalidade forte.
+* **C)** Cel-shaded, cartunesco, vibrante ou minimalista elegante.
+* **D)** Atmosférico e sombrio/melancólico, onde trilha sonora e iluminação criam o clima.
+
+### 10. Como você lida com a duração de um jogo?
+
+* **A)** Prefiro experiências mais curtas ou focadas (digamos, de 5 a 20 horas), bem amarradas.
+* **B)** Gosto de campanhas médias (20 a 50 horas) com boa variedade.
+* **C)** Quero jogos longos ou rejogáveis (50+ horas ou infinitos) para investir bastante tempo.
+* **D)** Não ligo para a duração, contanto que o jogo não enrole com preenchimento artificial.
+
+### 11. Qual destas frases soa mais como você?
+
+* **A)** *"Quero descobrir um segredo que ninguém me contou ou quebrar a lógica do sistema."*
+* **B)** *"Quero sentir que estou ficando cada vez mais forte, habilidoso ou eficiente."*
+* **C)** *"Quero me emocionar, rir ou ficar tenso com o que está acontecendo na tela."*
+* **D)** *"Quero uma experiência redondinha, original e com identidade própria."*
+
+### 12. Há alguma restrição importante para as recomendações?
+
+* **A)** Nenhuma restrição (vale *indie* ou AAA, qualquer gênero ou preço).
+* **B)** Prefiro jogos *indies* ou com preço mais acessível / que costumam entrar bem em promoções.
+* **C)** Evite terror pesado / *jumpscares* / gore excessivo.
+* **D)** Evite jogos muito punitivos, *grind* excessivo ou sistemas excessivamente complexos.

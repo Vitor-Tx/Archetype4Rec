@@ -1,0 +1,163 @@
+{
+  "persona_id": "P03",
+  "questionnaire": "caso3_q2",
+  "ficha_sha256": "fce74bcea8396d34141130073045e0d51a90b1a93a7cc287bde8c1ed3989e921",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.828818+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Diante de enigmas complexos ou desafios de sobrevivência, prefiro observar o ambiente com paciência e testar hipóteses por conta própria até encontrar a solução sem recorrer a guias."
+    },
+    "2": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "O que torna uma obra inesquecível para mim é a densidade da sua narrativa e dos seus personagens, aliada à liberdade de explorar cada canto solitariamente em busca de segredos ocultos."
+    },
+    "3": {
+      "order": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "annulled": [
+        1,
+        2
+      ],
+      "reasoning": "Busco sempre jornadas solitárias de interpretação e descoberta com atmosfera densa e narrativa profunda, rejeitando combates frenéticos ou experiências multiplayer."
+    },
+    "4": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        2,
+        4
+      ],
+      "reasoning": "Meu maior prazer ao explorar um mundo virtual é investigar seus mistérios nas entrelinhas, lendo cada diário e anotando pistas com calma no meu caderno."
+    },
+    "5": {
+      "order": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Quando sinto necessidade de variar, busco obras que mantenham a profundidade artística que aprecio sob novas perspectivas ou simplesmente faço uma pausa dedicada à leitura."
+    },
+    "6": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Adoro aproveitar a tranquilidade da noite, com as luzes apagadas e bons fones de ouvido, para mergulhar por horas em uma jornada longa e profundamente imersiva."
+    },
+    "7": {
+      "order": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Não me deixo levar pelo alarde popular e prefiro consultar ensaios e análises da crítica especializada que discutam a qualidade da escrita e da direção de arte."
+    },
+    "8": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Abandono imediatamente qualquer jogo que quebre minha imersão solitária exigindo disputas competitivas ou confrontos contra outros jogadores."
+    },
+    "9": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Vejo os jogos como extensão da literatura e do cinema de arte, por isso valorizo acima de tudo obras autorais com identidade estética, trilha sonora e direção artística marcantes."
+    },
+    "10": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Como tradutora e revisora, dou enorme peso à qualidade argumentativa e à profundidade das análises que avaliam com seriedade a escrita e a ambientação da obra."
+    },
+    "11": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Desconfio de jogos gratuitos com microtransações e faço questão de pagar até o valor cheio de lançamento por produções completas e autorais que entreguem a experiência intimista que procuro."
+    },
+    "12": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Valorizo recomendações que tragam propostas autorais surpreendentes e que exijam minha concentração e atenção aos detalhes, longe de qualquer interação social ou superficialidade."
+    }
+  },
+  "replay_string": "1:2,1,4,3!3;2:1,3,2,4!4;3:3,4,1,2!1,2;4:1,3,2,4!2,4;5:1,4,2,3;6:2,1,3,4!1,3,4;7:3,2,4,1!1;8:1,2,3,4!2,3,4;9:3,4,2,1!1;10:2,1,3,4!1,3,4;11:4,1,2,3!1,2,3;12:2,1,4,3!3"
+}

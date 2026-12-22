@@ -1,0 +1,31 @@
+{
+  "dataset_version": "3.0",
+  "methodology_note": "4 Personas Puras Estratificadas (1 por arquétipo: P01 Herói, P02 Bobo, P03 Explorador, P04 Sábio), geradas no Gemini 4 Argon (High) em chamadas 100% stateless e isoladas (1 chamada para a ficha cega, 1 chamada separada para responder às 12 questões sob as regras de 2026-11-15).",
+  "estrutura": "PNN.json = ficha imutável; respostas/caso3_qN/PNN.json = respostas ao questionário N do Caso 3 (ficha_sha256 aponta a ficha usada); sha256 = SHA-256 do JSON canônico (json.dumps com sort_keys=True e ensure_ascii=False, em UTF-8) de cada arquivo, a mesma receita do hash 2.0.",
+  "origem": {
+    "dataset_version": "2.0",
+    "sha256_canonical": "6238e53c83d8512a4c0160d98829f8df26e85b2ce2162cbcad5e3393e9c7e54d"
+  },
+  "sha256": {
+    "P01.json": "55268143560d65490613309a2ece3a5b8b1821f92eea14f36d67f75abec3c68a",
+    "respostas/caso3_q1/P01.json": "9e697fe59e416d6225918c284b307cc8fc96806084d31198c95cbcfdb0a96fba",
+    "P02.json": "543e1024aaf6ec2fac9b18b9126b43239460f8c636c908358452a2d813510b6e",
+    "respostas/caso3_q1/P02.json": "d6233834ff9501e7f75f316a9959ba1fef6a08ea308bfd408725aade267ff239",
+    "P03.json": "fce74bcea8396d34141130073045e0d51a90b1a93a7cc287bde8c1ed3989e921",
+    "respostas/caso3_q1/P03.json": "1395c235f93a4aed50739e92002c66cf170184f39ffd8f3f25035f0e7eab387c",
+    "P04.json": "578d3c0754265571b6cb439efd35080ed8f5ab4886ce56f84bb656096cd84cc7",
+    "respostas/caso3_q1/P04.json": "92e3e378c08ae2ccd0bf5cf2df18b2f496ce403a930559f1b893d50f0d438995",
+    "respostas/caso3_q2/P01.json": "944d42c5f1c79802685c0693afe686e8a0c544cf4d8f6486842118a250f3e0eb",
+    "respostas/caso3_q3/P01.json": "401ec467ca52606afa2092190ce78d7e39585bcab96f323a03cda6d78ee0dece",
+    "respostas/caso3_q4/P01.json": "eb6322385c3c9b648c7a8a23c3a49ac80a282b0705a16d4dd5baf985feb86d39",
+    "respostas/caso3_q2/P02.json": "fd9ad4d12107bcf18c783a95cbd19e9563cbeba1faaa9ca64723ee98c6d1b01d",
+    "respostas/caso3_q3/P02.json": "88883e7557a0693d35547462363ba882675585d1a692e3d06da39a2fae54ccdb",
+    "respostas/caso3_q4/P02.json": "378160cb6727fa3df2f20f40866db723b735288c8daa2e2680901f6f91d2e91a",
+    "respostas/caso3_q2/P03.json": "d4eff16c48ca8ed30a238df9a28f5748dfbe7fec5a823b0dfb991a315a8724d3",
+    "respostas/caso3_q3/P03.json": "22d3cbd456a7ef2b08c5d2e949dc5e8e191b06f62eb681a7c787091c2f80a2d4",
+    "respostas/caso3_q4/P03.json": "3f5cc2a51aa79057dd3a22acb0355e8306c24b8326fb094a5ed69f09b0b2b491",
+    "respostas/caso3_q2/P04.json": "715918ffd140de22f499b6e9faa856b5aa2d16dc8f5c59cb8a8553352b0b88e9",
+    "respostas/caso3_q3/P04.json": "6eab228481386be76dcfdfd8d72bc3b670842d42e1c96ca30c470a6a7fd6601e",
+    "respostas/caso3_q4/P04.json": "1d01fc394fc1d8626c8d5f9eba54c13a06607f43357fe61d8f15b9f42767158d"
+  }
+}

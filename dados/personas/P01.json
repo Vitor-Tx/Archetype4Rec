@@ -1,0 +1,20 @@
+{
+  "persona_id": "P01",
+  "group": "A_PURA",
+  "group_label": "Grupo A (Pura)",
+  "target_archetypes": [
+    "HERÓI"
+  ],
+  "archetype_focus_summary": "Ação competitiva de alta exigência mecânica, reflexos rápidos, adrenalina, combate/tiro e superação de desafios difíceis.",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "ficha_call_id": "964468bf-060b-40ec-9461-adc88c2fbd5e",
+  "generated_at_utc": "2026-11-16T03:23:37.743929+00:00",
+  "ficha": {
+    "name": "Rafael Oliveira (28 anos, Engenheiro de Automação)",
+    "biography": "Rafael tem uma rotina profissional intensa e encontra nos jogos eletrônicos uma válvula de escape movida a pura adrenalina e foco absoluto. Ele é apaixonado por títulos de tiro, jogos de luta competitivos e experiências de combate frenético que exigem reflexos apurados. Sua maior motivação ao jogar à noite ou nos finais de semana é superar adversários difíceis e sentir a evolução real da própria habilidade manual. Para ele, a diversão está diretamente ligada à tensão de uma partida disputada e à satisfação de dominar sistemas de controle complexos.",
+    "gaming_habits": "Suas sessões de jogo são marcadas por concentração total, ritmo acelerado e postura competitiva do início ao fim. Quando encontra um desafio punitivo ou um oponente mais habilidoso, ele insiste, estuda seus erros e treina mecânicas difíceis por horas até atingir o domínio completo. Ele prefere ir direto para o confronto sem perder tempo com distrações secundárias, mantendo periféricos ajustados para o menor tempo de resposta possível. Mesmo em dias corridos, prioriza partidas intensas que coloquem sua coordenação motora e velocidade de reação à prova.",
+    "hard_constraints": "Rafael rejeita imediatamente jogos lentos, contemplativos ou que priorizem longas narrativas passivas e caminhadas sem ação constante. Ele não tem paciência para experiências casuais, simuladores tranquilos ou títulos que não ofereçam um desafio real e punitivo. Se um jogo demora a apresentar combates exigentes ou possui controles lentos e imprecisos, ele abandona a partida nos primeiros minutos.",
+    "price_and_review_pref": "Ele não se importa de pagar caro em lançamentos ou edições completas, desde que o jogo entregue ação visceral e maestria mecânica. Antes de comprar, costuma consultar análises e a aprovação da comunidade para ter certeza de que o título é sólido, bem otimizado e responsivo nos controles. Embora prefira jogos pagos consagrados, também joga títulos gratuitos se tiverem alto nível competitivo e boa reputação entre jogadores veteranos."
+  }
+}

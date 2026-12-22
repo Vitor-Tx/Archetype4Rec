@@ -1,0 +1,160 @@
+{
+  "persona_id": "P01",
+  "questionnaire": "caso3_q4",
+  "ficha_sha256": "55268143560d65490613309a2ece3a5b8b1821f92eea14f36d67f75abec3c68a",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.826905+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Minha maior motivação é dominar sistemas de controle complexos e sentir a evolução constante da minha habilidade manual e dos meus reflexos, sem perder tempo com narrativas lentas."
+    },
+    "2": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        3,
+        4
+      ],
+      "reasoning": "Busco pura adrenalina, confrontos intensos e foco absoluto após o trabalho, rejeitando completamente experiências tranquilas, casuais ou introspectivas."
+    },
+    "3": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Quando enfrento um desafio punitivo ou adversário difícil, insisto, estudo meus erros e treino as mecânicas por horas até alcançar o domínio completo."
+    },
+    "4": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Costumo consultar análises técnicas e recomendações confiáveis para garantir que o jogo seja sólido, bem otimizado e tenha controles responsivos."
+    },
+    "5": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Sou atraído por desafios imponentes que exigem superação constante e rejeito imediatamente universos lentos e contemplativos."
+    },
+    "6": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [],
+      "reasoning": "Quando domino totalmente um título, prefiro partir para outro jogo que mantenha o mesmo nível de ação visceral, combate frenético e exigência mecânica."
+    },
+    "7": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Priorizo jogos consagrados, bem avaliados e com comunidades competitivas ativas que garantam partidas intensas e suporte contínuo."
+    },
+    "8": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Encaro os jogos como uma dedicação contínua para aprimorar meus reflexos e precisão, aproveitando também partidas rápidas e intensas nos dias mais corridos."
+    },
+    "9": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Abandono nos primeiros minutos qualquer jogo que tenha progressão lenta, clima contemplativo ou ausência de ação e desafio constante."
+    },
+    "10": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Para decidir onde investir meu tempo e dinheiro, confio em análises bem fundamentadas que comprovem a qualidade técnica, a otimização e a precisão dos controles."
+    },
+    "11": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Não me importo de pagar caro em lançamentos ou edições completas quando tenho certeza de que o jogo entrega a ação visceral e a maestria mecânica que procuro."
+    },
+    "12": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Minha expectativa principal é sempre testar minha velocidade de reação, coordenação motora e domínio mecânico, passando longe de jogos casuais de descanso."
+    }
+  },
+  "replay_string": "1:2,4,3,1!1;2:2,1,3,4!3,4;3:1,2,3,4!4;4:3,1,2,4!1,2,4;5:1,2,3,4!4;6:2,1,3,4;7:2,1,3,4!4;8:2,1,4,3;9:4,1,2,3!1,2,3;10:2,1,3,4!1,3,4;11:4,1,2,3!1,2,3;12:1,3,2,4!4"
+}

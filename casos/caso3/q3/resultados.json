@@ -1,0 +1,3910 @@
+{
+  "experiment": "TCC_Caso3_Personas_Sinteticas",
+  "questionnaire": "caso3_q3",
+  "updated_at_utc": "2026-11-22T02:29:26.531318+00:00",
+  "total_personas": 4,
+  "persona_runs": [
+    {
+      "persona_id": "P01",
+      "name": "Rafael Oliveira (28 anos, Engenheiro de Automação)",
+      "group": "A_PURA",
+      "group_label": "Grupo A (Pura)",
+      "target_archetypes": [
+        "HERÓI"
+      ],
+      "replay_string": "1:1,3,2,4!2,4;2:1,2,3,4!4;3:1,2,4,3;4:2,1,3,4!1,3,4;5:2,1,3,4!3,4;6:4,1,2,3!1,2,3;7:2,1,3,4!4;8:1,2,4,3!4,3;9:3,1,2,4!1,2,4;10:1,2,3,4!2,3,4;11:4,1,3,2;12:1,3,2,4!4",
+      "answers_sha256": "401ec467ca52606afa2092190ce78d7e39585bcab96f323a03cda6d78ee0dece",
+      "normal_questions_annulled_count": 9,
+      "case3_execution": {
+        "calculated_profile": {
+          "archetype_scores": {
+            "HERÓI": 585.94,
+            "BOBO": 193.38,
+            "EXPLORADOR": 184.25,
+            "SÁBIO": 45.72
+          },
+          "archetype_multipliers": {
+            "HERÓI": 5.0,
+            "BOBO": 3.25,
+            "EXPLORADOR": 2.75,
+            "SÁBIO": 2.75
+          },
+          "archetype_ctg_multipliers": {
+            "HERÓI": 3.0,
+            "BOBO": 1.75,
+            "EXPLORADOR": 2.0,
+            "SÁBIO": 1.75
+          },
+          "dominant_archetype_top1": "HERÓI",
+          "dominant_archetypes_top2": [
+            "HERÓI",
+            "BOBO"
+          ],
+          "archetype_match_exact": true,
+          "archetype_match_top2": true,
+          "contradiction_annulments": {},
+          "activated_ctg_tags": {
+            "ROLE-PLAYING": 1.75,
+            "COMBAT-FIGHTING": 1.0,
+            "SHOOTER": 1.0,
+            "STRATEGY": 0.75,
+            "ACTION-ADVENTURE": 0.75
+          },
+          "activated_mod_tags": {
+            "EVALUATIONS": 4.25,
+            "DIFFICULTY": 4.0,
+            "MULTIPLAYER": 2.25,
+            "DISCOVERY": 1.5,
+            "PLANNING": 1.25,
+            "REPLAYABILITY": 1.0,
+            "FAST-PACE": 1.0,
+            "COMPETITION": 1.0,
+            "INTENSITY": 1.0,
+            "FUNNY": 0.75,
+            "POPULARITY": 0.75
+          },
+          "top_semantic_tags": {
+            "CHALLENGE": 9.688,
+            "MASTERY": 9.375,
+            "DISCOVERY": 8.375,
+            "EXPLORATION": 7.5,
+            "SOCIAL": 7.0,
+            "EXPERIMENTATION": 6.625,
+            "PLAYFULNESS": 6.0,
+            "COOPERATION": 6.0,
+            "PLANNING": 5.5,
+            "POWER": 5.0
+          },
+          "positive_filter_tags": [
+            "ACTIVE-UPDATE",
+            "ALL-TIME-REVIEWS",
+            "CURATOR-APPROVED",
+            "FREE-TO-PLAY",
+            "HIGH-CRITICAL-ACCLAIM",
+            "HIGH-PLAYER-COUNT",
+            "HIGH-REVIEW-SCORE",
+            "HIGH-VALUE",
+            "LONG-PLAYTIME",
+            "LOW-COMMITMENT",
+            "LOW-DIFFICULTY",
+            "MULTIPLAYER",
+            "POSITIVE-REVIEWS",
+            "RECENT-REVIEWS",
+            "SHORT-PLAYTIME",
+            "TRUSTED-RECOMMENDATIONS",
+            "VERY-POSITIVE-REVIEWS"
+          ],
+          "exclude_tags": [
+            "EXCLUDE-COMPETITIVE",
+            "EXCLUDE-CONTEMPLATIVE",
+            "EXCLUDE-HARDCORE",
+            "EXCLUDE-MMO",
+            "EXCLUDE-SLOW-PACED"
+          ],
+          "operational_flags": [
+            "NO-PRICE-RESTRICTION",
+            "PRESERVE-PREVIOUS-PREFERENCES"
+          ]
+        },
+        "filter_funnel": {
+          "total_catalog_games": 53357,
+          "survived_hard_exclusions": 6143,
+          "survived_positive_filters": 344,
+          "relaxation_note": "Relaxamento controlado aplicado: exigidos >= 14 de 16 filtros positivos (EXCLUDE-* preservados integralmente)."
+        },
+        "top_10_candidates": [
+          {
+            "rank": 1,
+            "app_id": 278080,
+            "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+            "release_date": "2014-05-13",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 84.1,
+            "total_reviews": 13024,
+            "raw_steam_tags": [
+              "Action",
+              "Action RPG",
+              "Adventure",
+              "Beat 'em up",
+              "Casual",
+              "Co-op",
+              "Fighting",
+              "Great Soundtrack",
+              "Hack and Slash",
+              "Historical",
+              "JRPG",
+              "Local Co-Op"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 216.0,
+              "BOBO": 96.0,
+              "EXPLORADOR": 90.0,
+              "SÁBIO": 24.0
+            },
+            "c_prox": 0.9781,
+            "total_score": 422.352,
+            "score_breakdown": {
+              "base_semantic": 86.728,
+              "archetype_alignment": 422.352,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "PLANNING",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 843200,
+            "name": "Alien Hominid Invasion",
+            "release_date": "2023-11-01",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 89.2,
+            "total_reviews": 1558,
+            "raw_steam_tags": [
+              "Action",
+              "Action Roguelike",
+              "Aliens",
+              "Arcade",
+              "Beat 'em up",
+              "Cartoony",
+              "Casual",
+              "Co-op",
+              "Cute",
+              "Local Multiplayer",
+              "Multiplayer",
+              "Nonlinear"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 216.0,
+              "BOBO": 216.0,
+              "EXPLORADOR": 90.0,
+              "SÁBIO": 3.0
+            },
+            "c_prox": 0.7292,
+            "total_score": 377.023,
+            "score_breakdown": {
+              "base_semantic": 84.853,
+              "archetype_alignment": 377.023,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "ROLE-PLAYING",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "DISCOVERY",
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "POPULARITY",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 1805480,
+            "name": "Like a Dragon: Ishin!",
+            "release_date": "2023-02-21",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 83.3,
+            "total_reviews": 4905,
+            "raw_steam_tags": [
+              "Action",
+              "Action RPG",
+              "Action-Adventure",
+              "Adventure",
+              "Beat 'em up",
+              "Comedy",
+              "Funny",
+              "Gore",
+              "Great Soundtrack",
+              "Hack and Slash",
+              "Historical",
+              "JRPG"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 144.0,
+              "BOBO": 24.0,
+              "EXPLORADOR": 90.0,
+              "SÁBIO": 0.0
+            },
+            "c_prox": 0.8677,
+            "total_score": 333.411,
+            "score_breakdown": {
+              "base_semantic": 68.178,
+              "archetype_alignment": 333.411,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "DISCOVERY",
+              "FAST-PACE",
+              "FUNNY",
+              "INTENSITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 4,
+            "app_id": 420290,
+            "name": "Blackwake",
+            "release_date": "2020-02-19",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 80.9,
+            "total_reviews": 25706,
+            "raw_steam_tags": [
+              "Action",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Co-op",
+              "Early Access",
+              "First-Person",
+              "FPS",
+              "Funny",
+              "Indie",
+              "Multiplayer",
+              "Naval"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 189.0,
+              "BOBO": 180.0,
+              "EXPLORADOR": 54.0,
+              "SÁBIO": 36.0
+            },
+            "c_prox": 0.7414,
+            "total_score": 300.867,
+            "score_breakdown": {
+              "base_semantic": 89.213,
+              "archetype_alignment": 300.867,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "SHOOTER",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "DISCOVERY",
+              "FAST-PACE",
+              "FUNNY",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "PLANNING",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 5,
+            "app_id": 1428100,
+            "name": "Instruments of Destruction",
+            "release_date": "2024-05-10",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 92.5,
+            "total_reviews": 1221,
+            "raw_steam_tags": [
+              "3D",
+              "Action",
+              "Action-Adventure",
+              "Arcade",
+              "Automobile Sim",
+              "Casual",
+              "Destruction",
+              "Driving",
+              "Early Access",
+              "Mechs",
+              "Modern",
+              "Physics"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 336.0,
+              "BOBO": 84.0,
+              "EXPLORADOR": 9.0,
+              "SÁBIO": 6.0
+            },
+            "c_prox": 0.8885,
+            "total_score": 298.707,
+            "score_breakdown": {
+              "base_semantic": 56.25,
+              "archetype_alignment": 298.707,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "FAST-PACE",
+              "INTENSITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 6,
+            "app_id": 1222300,
+            "name": "Into The Flames",
+            "release_date": "2023-01-10",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 85.8,
+            "total_reviews": 1377,
+            "raw_steam_tags": [
+              "Action",
+              "America",
+              "Casual",
+              "Driving",
+              "Early Access",
+              "Education",
+              "Family Friendly",
+              "First-Person",
+              "FPS",
+              "Immersive Sim",
+              "Indie",
+              "Modern"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 189.0,
+              "BOBO": 144.0,
+              "EXPLORADOR": 45.0,
+              "SÁBIO": 6.0
+            },
+            "c_prox": 0.8367,
+            "total_score": 289.051,
+            "score_breakdown": {
+              "base_semantic": 82.072,
+              "archetype_alignment": 289.051,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "MULTIPLAYER",
+              "POPULARITY",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 7,
+            "app_id": 1017180,
+            "name": "The Long Drive",
+            "release_date": "2019-09-25",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 90.7,
+            "total_reviews": 38999,
+            "raw_steam_tags": [
+              "Action",
+              "Adventure",
+              "Automobile Sim",
+              "Casual",
+              "Driving",
+              "Early Access",
+              "Exploration",
+              "First-Person",
+              "Horror",
+              "Indie",
+              "Multiplayer",
+              "Open World"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 189.0,
+              "BOBO": 96.0,
+              "EXPLORADOR": 84.0,
+              "SÁBIO": 36.0
+            },
+            "c_prox": 0.9486,
+            "total_score": 274.92,
+            "score_breakdown": {
+              "base_semantic": 70.072,
+              "archetype_alignment": 274.92,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "MULTIPLAYER",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 8,
+            "app_id": 418620,
+            "name": "The TakeOver",
+            "release_date": "2019-11-09",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 84.8,
+            "total_reviews": 1018,
+            "raw_steam_tags": [
+              "1990's",
+              "Action",
+              "Adventure",
+              "Arcade",
+              "Beat 'em up",
+              "Casual",
+              "Classic",
+              "Co-op Campaign",
+              "Fighting",
+              "Gore",
+              "Indie",
+              "Local Co-Op"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 168.0,
+              "BOBO": 108.0,
+              "EXPLORADOR": 36.0,
+              "SÁBIO": 0.0
+            },
+            "c_prox": 0.8887,
+            "total_score": 272.129,
+            "score_breakdown": {
+              "base_semantic": 76.713,
+              "archetype_alignment": 272.129,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "DISCOVERY",
+              "EVALUATIONS",
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 9,
+            "app_id": 302710,
+            "name": "BlazeRush",
+            "release_date": "2014-10-28",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 87.7,
+            "total_reviews": 1596,
+            "raw_steam_tags": [
+              "4 Player Local",
+              "Action",
+              "Arcade",
+              "Atmospheric",
+              "Casual",
+              "Combat Racing",
+              "Controller",
+              "Driving",
+              "Futuristic",
+              "Indie",
+              "Isometric",
+              "Local Co-Op"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 288.0,
+              "BOBO": 192.0,
+              "EXPLORADOR": 24.0,
+              "SÁBIO": 6.0
+            },
+            "c_prox": 0.8305,
+            "total_score": 265.734,
+            "score_breakdown": {
+              "base_semantic": 59.675,
+              "archetype_alignment": 265.734,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 10,
+            "app_id": 252110,
+            "name": "Lovers in a Dangerous Spacetime",
+            "release_date": "2015-09-09",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 93.0,
+            "total_reviews": 3768,
+            "raw_steam_tags": [
+              "2D",
+              "4 Player Local",
+              "Action",
+              "Action-Adventure",
+              "Cartoony",
+              "Casual",
+              "Co-op",
+              "Co-op Campaign",
+              "Colorful",
+              "Combat",
+              "Cute",
+              "Indie"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 135.0,
+              "BOBO": 120.0,
+              "EXPLORADOR": 30.0,
+              "SÁBIO": 3.0
+            },
+            "c_prox": 0.7619,
+            "total_score": 252.005,
+            "score_breakdown": {
+              "base_semantic": 65.081,
+              "archetype_alignment": 252.005,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          }
+        ],
+        "top_3_recommendations": [
+          {
+            "rank": 1,
+            "app_id": 278080,
+            "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+            "release_date": "2014-05-13",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 84.1,
+            "total_reviews": 13024,
+            "raw_steam_tags": [
+              "Action",
+              "Action RPG",
+              "Adventure",
+              "Beat 'em up",
+              "Casual",
+              "Co-op",
+              "Fighting",
+              "Great Soundtrack",
+              "Hack and Slash",
+              "Historical",
+              "JRPG",
+              "Local Co-Op"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 216.0,
+              "BOBO": 96.0,
+              "EXPLORADOR": 90.0,
+              "SÁBIO": 24.0
+            },
+            "c_prox": 0.9781,
+            "total_score": 422.352,
+            "score_breakdown": {
+              "base_semantic": 86.728,
+              "archetype_alignment": 422.352,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "PLANNING",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 843200,
+            "name": "Alien Hominid Invasion",
+            "release_date": "2023-11-01",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 89.2,
+            "total_reviews": 1558,
+            "raw_steam_tags": [
+              "Action",
+              "Action Roguelike",
+              "Aliens",
+              "Arcade",
+              "Beat 'em up",
+              "Cartoony",
+              "Casual",
+              "Co-op",
+              "Cute",
+              "Local Multiplayer",
+              "Multiplayer",
+              "Nonlinear"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 216.0,
+              "BOBO": 216.0,
+              "EXPLORADOR": 90.0,
+              "SÁBIO": 3.0
+            },
+            "c_prox": 0.7292,
+            "total_score": 377.023,
+            "score_breakdown": {
+              "base_semantic": 84.853,
+              "archetype_alignment": 377.023,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "ROLE-PLAYING",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "DISCOVERY",
+              "FAST-PACE",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "POPULARITY",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 1805480,
+            "name": "Like a Dragon: Ishin!",
+            "release_date": "2023-02-21",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 83.3,
+            "total_reviews": 4905,
+            "raw_steam_tags": [
+              "Action",
+              "Action RPG",
+              "Action-Adventure",
+              "Adventure",
+              "Beat 'em up",
+              "Comedy",
+              "Funny",
+              "Gore",
+              "Great Soundtrack",
+              "Hack and Slash",
+              "Historical",
+              "JRPG"
+            ],
+            "dominant_game_archetype": "HERÓI",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 144.0,
+              "BOBO": 24.0,
+              "EXPLORADOR": 90.0,
+              "SÁBIO": 0.0
+            },
+            "c_prox": 0.8677,
+            "total_score": 333.411,
+            "score_breakdown": {
+              "base_semantic": 68.178,
+              "archetype_alignment": 333.411,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING",
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "DISCOVERY",
+              "FAST-PACE",
+              "FUNNY",
+              "INTENSITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "persona_id": "P02",
+      "name": "Gabriel Martins (24 anos, Produtor de Eventos e Social Media)",
+      "group": "A_PURA",
+      "group_label": "Grupo A (Pura)",
+      "target_archetypes": [
+        "BOBO"
+      ],
+      "replay_string": "1:3,1,4,2;2:2,1,3,4;3:4,1,3,2!2;4:4,1,2,3!1,2,3;5:1,4,2,3!3;6:3,1,2,4!1,2,4;7:1,2,3,4!4;8:3,4,1,2!2;9:1,2,3,4!2,3,4;10:1,2,3,4!2,3,4;11:2,1,4,3;12:3,4,2,1!1",
+      "answers_sha256": "88883e7557a0693d35547462363ba882675585d1a692e3d06da39a2fae54ccdb",
+      "normal_questions_annulled_count": 5,
+      "case3_execution": {
+        "calculated_profile": {
+          "archetype_scores": {
+            "HERÓI": 145.25,
+            "BOBO": 511.81,
+            "EXPLORADOR": 138.09,
+            "SÁBIO": 94.69
+          },
+          "archetype_multipliers": {
+            "HERÓI": 3.5,
+            "BOBO": 4.75,
+            "EXPLORADOR": 2.5,
+            "SÁBIO": 3.75
+          },
+          "archetype_ctg_multipliers": {
+            "HERÓI": 2.0,
+            "BOBO": 2.0,
+            "EXPLORADOR": 1.75,
+            "SÁBIO": 1.0
+          },
+          "dominant_archetype_top1": "BOBO",
+          "dominant_archetypes_top2": [
+            "BOBO",
+            "HERÓI"
+          ],
+          "archetype_match_exact": true,
+          "archetype_match_top2": true,
+          "contradiction_annulments": {},
+          "activated_ctg_tags": {
+            "ACTION-ADVENTURE": 1.0,
+            "ROLE-PLAYING": 0.75,
+            "COMBAT-FIGHTING": 0.5,
+            "SHOOTER": 0.5
+          },
+          "activated_mod_tags": {
+            "MULTIPLAYER": 4.0,
+            "EVALUATIONS": 3.0,
+            "FUNNY": 2.0,
+            "RELAXATION": 2.0,
+            "POPULARITY": 2.0,
+            "DIFFICULTY": 1.25,
+            "PLANNING": 1.0,
+            "DISCOVERY": 1.0,
+            "REPLAYABILITY": 0.75,
+            "FAST-PACE": 0.75,
+            "ACCESSIBILITY": 0.75,
+            "COMPETITION": 0.5,
+            "INTENSITY": 0.5,
+            "ATMOSPHERE": 0.25
+          },
+          "top_semantic_tags": {
+            "SOCIAL": 9.375,
+            "COOPERATION": 9.25,
+            "PLAYFULNESS": 8.75,
+            "ACCESSIBILITY": 8.5,
+            "DISCOVERY": 8.312,
+            "HUMOR": 7.5,
+            "CHAOS": 7.5,
+            "TRANQUILITY": 6.75,
+            "CHALLENGE": 6.25,
+            "CONTEMPLATION": 6.0
+          },
+          "positive_filter_tags": [
+            "ACTIVE-UPDATE",
+            "ALL-TIME-REVIEWS",
+            "FREE-TO-PLAY",
+            "FREE-TO-PLAY-ONLY",
+            "HIGH-PLAYER-COUNT",
+            "HIGH-REVIEW-SCORE",
+            "HIGH-VALUE",
+            "LOW-COMMITMENT",
+            "LOW-DIFFICULTY",
+            "MULTIPLAYER",
+            "POSITIVE-REVIEWS",
+            "RECENT-REVIEWS",
+            "SHORT-PLAYTIME",
+            "VERY-POSITIVE-REVIEWS"
+          ],
+          "exclude_tags": [
+            "EXCLUDE-COMPETITIVE",
+            "EXCLUDE-HARDCORE",
+            "EXCLUDE-HIGH-TENSION",
+            "EXCLUDE-HORROR",
+            "EXCLUDE-MMO"
+          ],
+          "operational_flags": [
+            "NO-ADDITIONAL-PREFERENCE",
+            "PRESERVE-PREVIOUS-PREFERENCES"
+          ]
+        },
+        "filter_funnel": {
+          "total_catalog_games": 53357,
+          "survived_hard_exclusions": 1006,
+          "survived_positive_filters": 116,
+          "relaxation_note": "Relaxamento controlado aplicado: exigidos >= 13 de 14 filtros positivos (EXCLUDE-* preservados integralmente)."
+        },
+        "top_10_candidates": [
+          {
+            "rank": 1,
+            "app_id": 1529470,
+            "name": "Ethereal Estate",
+            "release_date": "2021-03-12",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 87.2,
+            "total_reviews": 242,
+            "raw_steam_tags": [
+              "3D",
+              "Casual",
+              "Co-op",
+              "Comedy",
+              "Cute",
+              "Dark Comedy",
+              "Dark Humor",
+              "Destruction",
+              "Exploration",
+              "First-Person",
+              "Free to Play",
+              "Funny"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 240.0,
+              "EXPLORADOR": 36.0,
+              "SÁBIO": 12.0
+            },
+            "c_prox": 0.8613,
+            "total_score": 415.185,
+            "score_breakdown": {
+              "base_semantic": 87.566,
+              "archetype_alignment": 415.185,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "FUNNY",
+              "MULTIPLAYER",
+              "POPULARITY",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 1067310,
+            "name": "Gravitas",
+            "release_date": "2019-08-23",
+            "is_free": true,
+            "review_score_description": "Overwhelmingly Positive",
+            "pos_ratio_pct": 98.0,
+            "total_reviews": 6696,
+            "raw_steam_tags": [
+              "3D",
+              "3D Platformer",
+              "Adventure",
+              "Co-op",
+              "Comedy",
+              "Dark Humor",
+              "First-Person",
+              "Free to Play",
+              "Funny",
+              "Indie",
+              "Parkour",
+              "Physics"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 27.0,
+              "BOBO": 432.0,
+              "EXPLORADOR": 108.0,
+              "SÁBIO": 12.0
+            },
+            "c_prox": 0.9085,
+            "total_score": 405.75,
+            "score_breakdown": {
+              "base_semantic": 97.066,
+              "archetype_alignment": 405.75,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "FUNNY",
+              "MULTIPLAYER",
+              "PLANNING"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 1188720,
+            "name": "Drunken Wrestlers",
+            "release_date": "2020-01-10",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 93.1,
+            "total_reviews": 594,
+            "raw_steam_tags": [
+              "Action",
+              "Blood",
+              "Casual",
+              "Fighting",
+              "Free to Play",
+              "Funny",
+              "Indie",
+              "Local Multiplayer",
+              "Multiplayer",
+              "Physics",
+              "Simulation",
+              "Sports"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 144.0,
+              "BOBO": 360.0,
+              "EXPLORADOR": 3.0,
+              "SÁBIO": 6.0
+            },
+            "c_prox": 0.8659,
+            "total_score": 383.364,
+            "score_breakdown": {
+              "base_semantic": 72.006,
+              "archetype_alignment": 383.364,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "COMPETITION",
+              "FAST-PACE",
+              "FUNNY",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 4,
+            "app_id": 607460,
+            "name": "Battle Snails",
+            "release_date": "2017-12-05",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 89.1,
+            "total_reviews": 322,
+            "raw_steam_tags": [
+              "3D",
+              "Action",
+              "Arcade",
+              "Cartoon",
+              "Casual",
+              "Character Customization",
+              "Colorful",
+              "Comedy",
+              "Cute",
+              "Early Access",
+              "Family Friendly",
+              "Free to Play"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 60.0,
+              "BOBO": 210.0,
+              "EXPLORADOR": 0.0,
+              "SÁBIO": 36.0
+            },
+            "c_prox": 0.9093,
+            "total_score": 365.526,
+            "score_breakdown": {
+              "base_semantic": 66.256,
+              "archetype_alignment": 365.526,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "ROLE-PLAYING",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "FAST-PACE",
+              "FUNNY",
+              "MULTIPLAYER",
+              "PLANNING",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 5,
+            "app_id": 1860570,
+            "name": "With You",
+            "release_date": "2022-03-07",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 88.8,
+            "total_reviews": 2413,
+            "raw_steam_tags": [
+              "2D",
+              "2D Platformer",
+              "Abstract",
+              "Action-Adventure",
+              "Adventure",
+              "Arcade",
+              "Cartoon",
+              "Cartoony",
+              "Casual",
+              "Co-op Campaign",
+              "Colorful",
+              "Cute"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 12.0,
+              "BOBO": 189.0,
+              "EXPLORADOR": 48.0,
+              "SÁBIO": 45.0
+            },
+            "c_prox": 0.9356,
+            "total_score": 356.001,
+            "score_breakdown": {
+              "base_semantic": 88.316,
+              "archetype_alignment": 356.001,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "FAST-PACE",
+              "MULTIPLAYER",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 6,
+            "app_id": 1233410,
+            "name": "MicroWorks",
+            "release_date": "2022-09-02",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 81.2,
+            "total_reviews": 1194,
+            "raw_steam_tags": [
+              "3D",
+              "Action",
+              "Arcade",
+              "Cartoony",
+              "Casual",
+              "Character Customization",
+              "Colorful",
+              "Cute",
+              "Family Friendly",
+              "Fast-Paced",
+              "First-Person",
+              "Funny"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 12.0,
+              "BOBO": 180.0,
+              "EXPLORADOR": 12.0,
+              "SÁBIO": 18.0
+            },
+            "c_prox": 0.8833,
+            "total_score": 340.353,
+            "score_breakdown": {
+              "base_semantic": 64.619,
+              "archetype_alignment": 340.353,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "FAST-PACE",
+              "FUNNY",
+              "MULTIPLAYER",
+              "POPULARITY",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 7,
+            "app_id": 437610,
+            "name": "SQUIDS FROM SPACE",
+            "release_date": "2017-06-16",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 88.0,
+            "total_reviews": 233,
+            "raw_steam_tags": [
+              "Action",
+              "Aliens",
+              "Casual",
+              "Early Access",
+              "Funny",
+              "Indie",
+              "Multiplayer",
+              "Resource Management",
+              "Retro",
+              "RTS",
+              "Shoot 'Em Up",
+              "Space"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 48.0,
+              "BOBO": 180.0,
+              "EXPLORADOR": 12.0,
+              "SÁBIO": 72.0
+            },
+            "c_prox": 0.8957,
+            "total_score": 332.1,
+            "score_breakdown": {
+              "base_semantic": 70.006,
+              "archetype_alignment": 332.1,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "SHOOTER"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "FAST-PACE",
+              "FUNNY",
+              "MULTIPLAYER",
+              "PLANNING",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 8,
+            "app_id": 1278060,
+            "name": "FPV SkyDive : FPV Drone Simulator",
+            "release_date": "2021-05-31",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 81.2,
+            "total_reviews": 1709,
+            "raw_steam_tags": [
+              "3D",
+              "Adventure",
+              "Casual",
+              "Co-op",
+              "Controller",
+              "Education",
+              "Exploration",
+              "First-Person",
+              "Flight",
+              "Local Multiplayer",
+              "Nature",
+              "Open World"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 54.0,
+              "BOBO": 216.0,
+              "EXPLORADOR": 24.0,
+              "SÁBIO": 12.0
+            },
+            "c_prox": 0.9474,
+            "total_score": 326.271,
+            "score_breakdown": {
+              "base_semantic": 74.253,
+              "archetype_alignment": 326.271,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "MULTIPLAYER"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 9,
+            "app_id": 399520,
+            "name": "Comedy Quest",
+            "release_date": "2015-09-02",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 85.4,
+            "total_reviews": 301,
+            "raw_steam_tags": [
+              "Adventure",
+              "Casual",
+              "Comedy",
+              "Free to Play",
+              "Funny",
+              "Indie",
+              "Multiplayer",
+              "Pixel Graphics",
+              "Point & Click",
+              "Retro",
+              "Short"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 150.0,
+              "EXPLORADOR": 72.0,
+              "SÁBIO": 3.0
+            },
+            "c_prox": 0.8235,
+            "total_score": 315.384,
+            "score_breakdown": {
+              "base_semantic": 65.928,
+              "archetype_alignment": 315.384,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "FUNNY",
+              "MULTIPLAYER",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 10,
+            "app_id": 2905970,
+            "name": "Sunset Motel: Prologue",
+            "release_date": "2024-07-29",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 94.0,
+            "total_reviews": 299,
+            "raw_steam_tags": [
+              "Action",
+              "America",
+              "Base Building",
+              "Building",
+              "Casual",
+              "Choices Matter",
+              "Cooking",
+              "Economy",
+              "First-Person",
+              "Free to Play",
+              "Funny",
+              "Life Sim"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 12.0,
+              "BOBO": 210.0,
+              "EXPLORADOR": 36.0,
+              "SÁBIO": 144.0
+            },
+            "c_prox": 0.7056,
+            "total_score": 313.133,
+            "score_breakdown": {
+              "base_semantic": 91.756,
+              "archetype_alignment": 313.133,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "FAST-PACE",
+              "FUNNY",
+              "MULTIPLAYER",
+              "PLANNING",
+              "POPULARITY",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          }
+        ],
+        "top_3_recommendations": [
+          {
+            "rank": 1,
+            "app_id": 1529470,
+            "name": "Ethereal Estate",
+            "release_date": "2021-03-12",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 87.2,
+            "total_reviews": 242,
+            "raw_steam_tags": [
+              "3D",
+              "Casual",
+              "Co-op",
+              "Comedy",
+              "Cute",
+              "Dark Comedy",
+              "Dark Humor",
+              "Destruction",
+              "Exploration",
+              "First-Person",
+              "Free to Play",
+              "Funny"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 240.0,
+              "EXPLORADOR": 36.0,
+              "SÁBIO": 12.0
+            },
+            "c_prox": 0.8613,
+            "total_score": 415.185,
+            "score_breakdown": {
+              "base_semantic": 87.566,
+              "archetype_alignment": 415.185,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "FUNNY",
+              "MULTIPLAYER",
+              "POPULARITY",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 1067310,
+            "name": "Gravitas",
+            "release_date": "2019-08-23",
+            "is_free": true,
+            "review_score_description": "Overwhelmingly Positive",
+            "pos_ratio_pct": 98.0,
+            "total_reviews": 6696,
+            "raw_steam_tags": [
+              "3D",
+              "3D Platformer",
+              "Adventure",
+              "Co-op",
+              "Comedy",
+              "Dark Humor",
+              "First-Person",
+              "Free to Play",
+              "Funny",
+              "Indie",
+              "Parkour",
+              "Physics"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 27.0,
+              "BOBO": 432.0,
+              "EXPLORADOR": 108.0,
+              "SÁBIO": 12.0
+            },
+            "c_prox": 0.9085,
+            "total_score": 405.75,
+            "score_breakdown": {
+              "base_semantic": 97.066,
+              "archetype_alignment": 405.75,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "COMPETITION",
+              "DISCOVERY",
+              "FAST-PACE",
+              "FUNNY",
+              "MULTIPLAYER",
+              "PLANNING"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "SHORT-PLAYTIME",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 1188720,
+            "name": "Drunken Wrestlers",
+            "release_date": "2020-01-10",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 93.1,
+            "total_reviews": 594,
+            "raw_steam_tags": [
+              "Action",
+              "Blood",
+              "Casual",
+              "Fighting",
+              "Free to Play",
+              "Funny",
+              "Indie",
+              "Local Multiplayer",
+              "Multiplayer",
+              "Physics",
+              "Simulation",
+              "Sports"
+            ],
+            "dominant_game_archetype": "BOBO",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 144.0,
+              "BOBO": 360.0,
+              "EXPLORADOR": 3.0,
+              "SÁBIO": 6.0
+            },
+            "c_prox": 0.8659,
+            "total_score": 383.364,
+            "score_breakdown": {
+              "base_semantic": 72.006,
+              "archetype_alignment": 383.364,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ACTION-ADVENTURE",
+              "COMBAT-FIGHTING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "COMPETITION",
+              "FAST-PACE",
+              "FUNNY",
+              "INTENSITY",
+              "MULTIPLAYER",
+              "POPULARITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "FREE-TO-PLAY",
+              "FREE-TO-PLAY-ONLY",
+              "HIGH-PLAYER-COUNT",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "MULTIPLAYER",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "persona_id": "P03",
+      "name": "Marina Alcântara (31 anos, Tradutora Literária e Revisora)",
+      "group": "A_PURA",
+      "group_label": "Grupo A (Pura)",
+      "target_archetypes": [
+        "EXPLORADOR"
+      ],
+      "replay_string": "1:2,4,1,3!3;2:1,4,2,3;3:2,3,4,1!4,1;4:3,1,2,4!1,2,4;5:3,4,2,1!2,1;6:1,2,3,4!2,3,4;7:3,4,2,1!1;8:2,1,3,4!4;9:3,1,2,4!1,2,4;10:3,1,2,4!1,2,4;11:4,3,1,2!2;12:2,4,1,3!1,3",
+      "answers_sha256": "22d3cbd456a7ef2b08c5d2e949dc5e8e191b06f62eb681a7c787091c2f80a2d4",
+      "normal_questions_annulled_count": 10,
+      "case3_execution": {
+        "calculated_profile": {
+          "archetype_scores": {
+            "HERÓI": 10.94,
+            "BOBO": 16.5,
+            "EXPLORADOR": 391.56,
+            "SÁBIO": 131.25
+          },
+          "archetype_multipliers": {
+            "HERÓI": 1.75,
+            "BOBO": 1.5,
+            "EXPLORADOR": 5.0,
+            "SÁBIO": 3.75
+          },
+          "archetype_ctg_multipliers": {
+            "HERÓI": 1.0,
+            "BOBO": 1.0,
+            "EXPLORADOR": 2.0,
+            "SÁBIO": 2.0
+          },
+          "dominant_archetype_top1": "EXPLORADOR",
+          "dominant_archetypes_top2": [
+            "EXPLORADOR",
+            "SÁBIO"
+          ],
+          "archetype_match_exact": true,
+          "archetype_match_top2": true,
+          "contradiction_annulments": {},
+          "activated_ctg_tags": {
+            "ROLE-PLAYING": 2.5,
+            "STRATEGY": 1.0
+          },
+          "activated_mod_tags": {
+            "EVALUATIONS": 4.0,
+            "DISCOVERY": 3.75,
+            "RELAXATION": 2.25,
+            "ATMOSPHERE": 2.0,
+            "DIFFICULTY": 1.25,
+            "REPLAYABILITY": 1.0,
+            "PLANNING": 1.0,
+            "NARRATIVE": 1.0,
+            "FUNNY": 0.5
+          },
+          "top_semantic_tags": {
+            "DISCOVERY": 4.844,
+            "EXPLORATION": 4.812,
+            "IMMERSION": 4.688,
+            "EXPERIMENTATION": 4.688,
+            "ATMOSPHERE": 4.375,
+            "NARRATIVE": 4.25,
+            "EXISTENTIALISM": 4.0,
+            "TRANQUILITY": 3.5,
+            "CONTEMPLATION": 3.5,
+            "CREATIVITY": 3.5
+          },
+          "positive_filter_tags": [
+            "CURATOR-APPROVED",
+            "HIGH-CRITICAL-ACCLAIM",
+            "LONG-PLAYTIME",
+            "LOW-COMMITMENT",
+            "LOW-DIFFICULTY",
+            "LOW-POPULARITY",
+            "LOW-REVIEW-VOLUME",
+            "OPEN-WORLD",
+            "SHORT-PLAYTIME",
+            "TRUSTED-RECOMMENDATIONS"
+          ],
+          "exclude_tags": [
+            "EXCLUDE-COMPETITIVE",
+            "EXCLUDE-PVP"
+          ],
+          "operational_flags": [
+            "DIVERSIFY-RECOMMENDATIONS",
+            "NO-ADDITIONAL-PREFERENCE",
+            "NO-PRICE-PREFERENCE",
+            "NO-PRICE-RESTRICTION"
+          ]
+        },
+        "filter_funnel": {
+          "total_catalog_games": 53357,
+          "survived_hard_exclusions": 46762,
+          "survived_positive_filters": 1631,
+          "relaxation_note": "Relaxamento controlado aplicado: exigidos >= 8 de 10 filtros positivos (EXCLUDE-* preservados integralmente)."
+        },
+        "top_10_candidates": [
+          {
+            "rank": 1,
+            "app_id": 536780,
+            "name": "Lost Grimoires: Stolen Kingdom",
+            "release_date": "2016-11-10",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 85.7,
+            "total_reviews": 259,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack",
+              "Hidden Object",
+              "Horror",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 168.0
+            },
+            "c_prox": 0.9973,
+            "total_score": 314.657,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 314.657,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 677020,
+            "name": "Eventide 3: Legacy of Legends",
+            "release_date": "2017-09-28",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 85.0,
+            "total_reviews": 273,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack",
+              "Hidden Object",
+              "Horror",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 168.0
+            },
+            "c_prox": 0.9973,
+            "total_score": 314.657,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 314.657,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 574270,
+            "name": "Lost Grimoires 2: Shard of Mystery",
+            "release_date": "2017-03-09",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 80.9,
+            "total_reviews": 199,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack",
+              "Hidden Object",
+              "Horror",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 168.0
+            },
+            "c_prox": 0.9973,
+            "total_score": 314.657,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 314.657,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 4,
+            "app_id": 559330,
+            "name": "A Fisherman's Tale",
+            "release_date": "2019-01-22",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 93.6,
+            "total_reviews": 1399,
+            "raw_steam_tags": [
+              "Adventure",
+              "Dark Humor",
+              "Fantasy",
+              "Indie",
+              "Multiplayer",
+              "Narration",
+              "Physics",
+              "Point & Click",
+              "Psychological",
+              "Psychological Horror",
+              "Puzzle",
+              "Relaxing"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 180.0,
+              "EXPLORADOR": 528.0,
+              "SÁBIO": 252.0
+            },
+            "c_prox": 0.8829,
+            "total_score": 312.899,
+            "score_breakdown": {
+              "base_semantic": 66.231,
+              "archetype_alignment": 312.899,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "FUNNY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 5,
+            "app_id": 269050,
+            "name": "Year Walk",
+            "release_date": "2014-03-06",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 90.6,
+            "total_reviews": 1972,
+            "raw_steam_tags": [
+              "Adventure",
+              "Atmospheric",
+              "Dark",
+              "Great Soundtrack",
+              "Horror",
+              "Indie",
+              "Mythology",
+              "Point & Click",
+              "Psychological Horror",
+              "Puzzle",
+              "Short",
+              "Singleplayer"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 3.0,
+              "BOBO": 24.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 144.0
+            },
+            "c_prox": 0.9977,
+            "total_score": 310.559,
+            "score_breakdown": {
+              "base_semantic": 53.731,
+              "archetype_alignment": 310.559,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 6,
+            "app_id": 1197030,
+            "name": "Mystic Pillars: A Story-Based Puzzle Game",
+            "release_date": "2020-03-04",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 86.7,
+            "total_reviews": 75,
+            "raw_steam_tags": [
+              "Addictive",
+              "Adventure",
+              "Atmospheric",
+              "Beautiful",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Hand-drawn",
+              "Indie",
+              "Isometric",
+              "Logic"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 3.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 405.0,
+              "SÁBIO": 72.0
+            },
+            "c_prox": 0.9641,
+            "total_score": 309.706,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 309.706,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "EVALUATIONS",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 7,
+            "app_id": 740090,
+            "name": "Lost Grimoires 3: The Forgotten Well",
+            "release_date": "2017-12-14",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 81.1,
+            "total_reviews": 185,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Hidden Object",
+              "Indie",
+              "Magic",
+              "Mystery"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 6.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 324.0,
+              "SÁBIO": 54.0
+            },
+            "c_prox": 0.9561,
+            "total_score": 307.145,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 307.145,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 8,
+            "app_id": 1564090,
+            "name": "Landlord of the Woods",
+            "release_date": "2021-03-17",
+            "is_free": false,
+            "review_score_description": "Overwhelmingly Positive",
+            "pos_ratio_pct": 97.4,
+            "total_reviews": 814,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Cute",
+              "Fantasy",
+              "Hand-drawn",
+              "Hidden Object",
+              "Indie",
+              "Logic",
+              "Magic",
+              "Physics"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 48.0,
+              "EXPLORADOR": 324.0,
+              "SÁBIO": 54.0
+            },
+            "c_prox": 0.9463,
+            "total_score": 305.558,
+            "score_breakdown": {
+              "base_semantic": 61.231,
+              "archetype_alignment": 305.558,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 9,
+            "app_id": 1067900,
+            "name": "HOME",
+            "release_date": "2019-05-11",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 90.2,
+            "total_reviews": 3346,
+            "raw_steam_tags": [
+              "3D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Cats",
+              "Character Customization",
+              "Choices Matter",
+              "Emotional",
+              "Exploration",
+              "Free to Play",
+              "Indie",
+              "Minimalist"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 240.0,
+              "SÁBIO": 48.0
+            },
+            "c_prox": 0.9591,
+            "total_score": 301.008,
+            "score_breakdown": {
+              "base_semantic": 49.981,
+              "archetype_alignment": 301.008,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 10,
+            "app_id": 816490,
+            "name": "Hidden Paws",
+            "release_date": "2018-03-22",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 86.3,
+            "total_reviews": 818,
+            "raw_steam_tags": [
+              "3D",
+              "Atmospheric",
+              "Beautiful",
+              "Casual",
+              "Cats",
+              "Colorful",
+              "Cute",
+              "Exploration",
+              "Family Friendly",
+              "Fantasy",
+              "Hidden Object",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 18.0,
+              "EXPLORADOR": 288.0,
+              "SÁBIO": 72.0
+            },
+            "c_prox": 0.9892,
+            "total_score": 299.971,
+            "score_breakdown": {
+              "base_semantic": 54.356,
+              "archetype_alignment": 299.971,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "EVALUATIONS",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          }
+        ],
+        "top_3_recommendations": [
+          {
+            "rank": 1,
+            "app_id": 536780,
+            "name": "Lost Grimoires: Stolen Kingdom",
+            "release_date": "2016-11-10",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 85.7,
+            "total_reviews": 259,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack",
+              "Hidden Object",
+              "Horror",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 168.0
+            },
+            "c_prox": 0.9973,
+            "total_score": 314.657,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 314.657,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 677020,
+            "name": "Eventide 3: Legacy of Legends",
+            "release_date": "2017-09-28",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 85.0,
+            "total_reviews": 273,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack",
+              "Hidden Object",
+              "Horror",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 168.0
+            },
+            "c_prox": 0.9973,
+            "total_score": 314.657,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 314.657,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 574270,
+            "name": "Lost Grimoires 2: Shard of Mystery",
+            "release_date": "2017-03-09",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 80.9,
+            "total_reviews": 199,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Colorful",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack",
+              "Hidden Object",
+              "Horror",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 480.0,
+              "SÁBIO": 168.0
+            },
+            "c_prox": 0.9973,
+            "total_score": 314.657,
+            "score_breakdown": {
+              "base_semantic": 59.356,
+              "archetype_alignment": 314.657,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "LOW-REVIEW-VOLUME",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "persona_id": "P04",
+      "name": "Eduardo Vasconcelos (37 anos, Engenheiro de Produção)",
+      "group": "A_PURA",
+      "group_label": "Grupo A (Pura)",
+      "target_archetypes": [
+        "SÁBIO"
+      ],
+      "replay_string": "1:4,2,3,1!1;2:1,2,4,3;3:2,1,4,3!4,3;4:2,1,3,4!1,3,4;5:4,3,1,2!1,2;6:3,1,2,4!1,2,4;7:2,3,1,4!4;8:2,1,3,4;9:3,1,2,4!1,2,4;10:2,1,3,4!1,3,4;11:1,4,3,2!2;12:4,2,3,1!1",
+      "answers_sha256": "6eab228481386be76dcfdfd8d72bc3b670842d42e1c96ca30c470a6a7fd6601e",
+      "normal_questions_annulled_count": 8,
+      "case3_execution": {
+        "calculated_profile": {
+          "archetype_scores": {
+            "HERÓI": 38.5,
+            "BOBO": 94.88,
+            "EXPLORADOR": 555.75,
+            "SÁBIO": 308.0
+          },
+          "archetype_multipliers": {
+            "HERÓI": 2.75,
+            "BOBO": 2.75,
+            "EXPLORADOR": 4.5,
+            "SÁBIO": 4.0
+          },
+          "archetype_ctg_multipliers": {
+            "HERÓI": 1.0,
+            "BOBO": 1.0,
+            "EXPLORADOR": 2.0,
+            "SÁBIO": 2.0
+          },
+          "dominant_archetype_top1": "EXPLORADOR",
+          "dominant_archetypes_top2": [
+            "EXPLORADOR",
+            "SÁBIO"
+          ],
+          "archetype_match_exact": false,
+          "archetype_match_top2": true,
+          "contradiction_annulments": {},
+          "activated_ctg_tags": {
+            "ROLE-PLAYING": 1.75,
+            "STRATEGY": 1.0
+          },
+          "activated_mod_tags": {
+            "EVALUATIONS": 4.75,
+            "RELAXATION": 3.0,
+            "DIFFICULTY": 1.75,
+            "DISCOVERY": 1.75,
+            "ATMOSPHERE": 1.5,
+            "FUNNY": 1.0,
+            "REPLAYABILITY": 1.0,
+            "PLANNING": 1.0,
+            "MULTIPLAYER": 1.0,
+            "FAST-PACE": 0.75,
+            "NARRATIVE": 0.75,
+            "POPULARITY": 0.5,
+            "ACCESSIBILITY": 0.25
+          },
+          "top_semantic_tags": {
+            "TRANQUILITY": 8.75,
+            "DISCOVERY": 8.75,
+            "EXPLORATION": 8.5,
+            "ACCESSIBILITY": 8.5,
+            "CONTEMPLATION": 8.25,
+            "EXPERIMENTATION": 8.25,
+            "IMMERSION": 8.0,
+            "NARRATIVE": 7.75,
+            "COZY": 7.5,
+            "ATMOSPHERE": 7.0
+          },
+          "positive_filter_tags": [
+            "ACTIVE-UPDATE",
+            "ALL-TIME-REVIEWS",
+            "CURATOR-APPROVED",
+            "FREE-TO-PLAY",
+            "HIGH-CRITICAL-ACCLAIM",
+            "HIGH-REVIEW-SCORE",
+            "HIGH-VALUE",
+            "LONG-PLAYTIME",
+            "LOW-COMMITMENT",
+            "LOW-DIFFICULTY",
+            "LOW-POPULARITY",
+            "POSITIVE-REVIEWS",
+            "RECENT-REVIEWS",
+            "REVIEW-CREDIBILITY",
+            "REVIEW-QUALITY",
+            "SHORT-PLAYTIME",
+            "TRUSTED-RECOMMENDATIONS",
+            "VERY-POSITIVE-REVIEWS"
+          ],
+          "exclude_tags": [
+            "EXCLUDE-COMPETITIVE",
+            "EXCLUDE-HARDCORE",
+            "EXCLUDE-HIGH-TENSION",
+            "EXCLUDE-HORROR",
+            "EXCLUDE-MMO"
+          ],
+          "operational_flags": [
+            "DIVERSIFY-RECOMMENDATIONS",
+            "NO-PRICE-RESTRICTION",
+            "PRESERVE-PREVIOUS-PREFERENCES"
+          ]
+        },
+        "filter_funnel": {
+          "total_catalog_games": 53357,
+          "survived_hard_exclusions": 7423,
+          "survived_positive_filters": 297,
+          "relaxation_note": "Relaxamento controlado aplicado: exigidos >= 16 de 17 filtros positivos (EXCLUDE-* preservados integralmente)."
+        },
+        "top_10_candidates": [
+          {
+            "rank": 1,
+            "app_id": 2459750,
+            "name": "Yohane the Parhelion - NUMAZU in the MIRAGE -",
+            "release_date": "2024-02-21",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 92.3,
+            "total_reviews": 414,
+            "raw_steam_tags": [
+              "3D",
+              "Adventure",
+              "Anime",
+              "Card Battler",
+              "Card Game",
+              "Casual",
+              "Cute",
+              "Dungeon Crawler",
+              "Fantasy",
+              "Female Protagonist",
+              "JRPG",
+              "Relaxing"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 12.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 144.0,
+              "SÁBIO": 90.0
+            },
+            "c_prox": 0.9904,
+            "total_score": 516.386,
+            "score_breakdown": {
+              "base_semantic": 101.75,
+              "archetype_alignment": 516.386,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 2138090,
+            "name": "Atelier Marie Remake: The Alchemist of Salburg",
+            "release_date": "2023-07-12",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 89.9,
+            "total_reviews": 296,
+            "raw_steam_tags": [
+              "2D",
+              "3D",
+              "Adventure",
+              "Anime",
+              "Cartoon",
+              "Casual",
+              "Crafting",
+              "Cute",
+              "Exploration",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 189.0,
+              "SÁBIO": 135.0
+            },
+            "c_prox": 0.9757,
+            "total_score": 512.098,
+            "score_breakdown": {
+              "base_semantic": 87.75,
+              "archetype_alignment": 512.098,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 866440,
+            "name": "What Never Was",
+            "release_date": "2019-01-11",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 94.9,
+            "total_reviews": 4861,
+            "raw_steam_tags": [
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Exploration",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "First-Person",
+              "Free to Play",
+              "Indie",
+              "Investigation",
+              "Magic"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 288.0,
+              "SÁBIO": 126.0
+            },
+            "c_prox": 0.9801,
+            "total_score": 480.39,
+            "score_breakdown": {
+              "base_semantic": 102.75,
+              "archetype_alignment": 480.39,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 4,
+            "app_id": 2322180,
+            "name": "A Tiny Sticker Tale",
+            "release_date": "2023-10-04",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 98.0,
+            "total_reviews": 305,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Auto Battler",
+              "Character Customization",
+              "Colorful",
+              "Controller",
+              "Cozy",
+              "Cute",
+              "Emotional",
+              "Exploration",
+              "Family Friendly",
+              "Indie"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 108.0,
+              "SÁBIO": 90.0
+            },
+            "c_prox": 0.9297,
+            "total_score": 474.084,
+            "score_breakdown": {
+              "base_semantic": 84.0,
+              "archetype_alignment": 474.084,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 5,
+            "app_id": 1299170,
+            "name": "Ova Magica",
+            "release_date": "2024-07-23",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 94.9,
+            "total_reviews": 374,
+            "raw_steam_tags": [
+              "3D",
+              "Agriculture",
+              "Building",
+              "Casual",
+              "Colorful",
+              "Cozy",
+              "Crafting",
+              "Creature Collector",
+              "Cute",
+              "Early Access",
+              "Farming Sim",
+              "Fishing"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 24.0,
+              "EXPLORADOR": 252.0,
+              "SÁBIO": 162.0
+            },
+            "c_prox": 0.9815,
+            "total_score": 471.838,
+            "score_breakdown": {
+              "base_semantic": 87.75,
+              "archetype_alignment": 471.838,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 6,
+            "app_id": 384190,
+            "name": "ABZU",
+            "release_date": "2016-08-02",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 92.9,
+            "total_reviews": 25304,
+            "raw_steam_tags": [
+              "Adventure",
+              "Atmospheric",
+              "Beautiful",
+              "Casual",
+              "Colorful",
+              "Controller",
+              "Exploration",
+              "Family Friendly",
+              "Fantasy",
+              "Great Soundtrack",
+              "Indie",
+              "Open World"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 168.0,
+              "SÁBIO": 72.0
+            },
+            "c_prox": 0.9767,
+            "total_score": 464.941,
+            "score_breakdown": {
+              "base_semantic": 89.75,
+              "archetype_alignment": 464.941,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "EVALUATIONS",
+              "NARRATIVE",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 7,
+            "app_id": 1067900,
+            "name": "HOME",
+            "release_date": "2019-05-11",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 90.2,
+            "total_reviews": 3346,
+            "raw_steam_tags": [
+              "3D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Cats",
+              "Character Customization",
+              "Choices Matter",
+              "Emotional",
+              "Exploration",
+              "Free to Play",
+              "Indie",
+              "Minimalist"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 240.0,
+              "SÁBIO": 48.0
+            },
+            "c_prox": 0.8629,
+            "total_score": 460.166,
+            "score_breakdown": {
+              "base_semantic": 99.25,
+              "archetype_alignment": 460.166,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 8,
+            "app_id": 2752720,
+            "name": "Dice Player One",
+            "release_date": "2024-09-12",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 92.3,
+            "total_reviews": 404,
+            "raw_steam_tags": [
+              "3D",
+              "Atmospheric",
+              "Card Battler",
+              "Card Game",
+              "Casual",
+              "Deckbuilding",
+              "Fantasy",
+              "Indie",
+              "Relaxing",
+              "Replay Value",
+              "Roguelike",
+              "Roguelike Deckbuilder"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 36.0,
+              "BOBO": 45.0,
+              "EXPLORADOR": 180.0,
+              "SÁBIO": 90.0
+            },
+            "c_prox": 0.971,
+            "total_score": 453.822,
+            "score_breakdown": {
+              "base_semantic": 101.0,
+              "archetype_alignment": 453.822,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "FAST-PACE",
+              "MULTIPLAYER",
+              "PLANNING",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 9,
+            "app_id": 1474200,
+            "name": "Sudoku RPG",
+            "release_date": "2021-02-10",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 84.9,
+            "total_reviews": 245,
+            "raw_steam_tags": [
+              "2D",
+              "Arcade",
+              "Casual",
+              "Colorful",
+              "Conversation",
+              "Cute",
+              "Exploration",
+              "Funny",
+              "Immersive Sim",
+              "Linear",
+              "Pixel Graphics",
+              "Procedural Generation"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 12.0,
+              "BOBO": 45.0,
+              "EXPLORADOR": 252.0,
+              "SÁBIO": 126.0
+            },
+            "c_prox": 0.9967,
+            "total_score": 443.417,
+            "score_breakdown": {
+              "base_semantic": 108.25,
+              "archetype_alignment": 443.417,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "FAST-PACE",
+              "FUNNY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 10,
+            "app_id": 1564090,
+            "name": "Landlord of the Woods",
+            "release_date": "2021-03-17",
+            "is_free": false,
+            "review_score_description": "Overwhelmingly Positive",
+            "pos_ratio_pct": 97.4,
+            "total_reviews": 814,
+            "raw_steam_tags": [
+              "2D",
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Cute",
+              "Fantasy",
+              "Hand-drawn",
+              "Hidden Object",
+              "Indie",
+              "Logic",
+              "Magic",
+              "Physics"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 48.0,
+              "EXPLORADOR": 324.0,
+              "SÁBIO": 54.0
+            },
+            "c_prox": 0.8358,
+            "total_score": 440.21,
+            "score_breakdown": {
+              "base_semantic": 112.75,
+              "archetype_alignment": 440.21,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          }
+        ],
+        "top_3_recommendations": [
+          {
+            "rank": 1,
+            "app_id": 2459750,
+            "name": "Yohane the Parhelion - NUMAZU in the MIRAGE -",
+            "release_date": "2024-02-21",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 92.3,
+            "total_reviews": 414,
+            "raw_steam_tags": [
+              "3D",
+              "Adventure",
+              "Anime",
+              "Card Battler",
+              "Card Game",
+              "Casual",
+              "Cute",
+              "Dungeon Crawler",
+              "Fantasy",
+              "Female Protagonist",
+              "JRPG",
+              "Relaxing"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 12.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 144.0,
+              "SÁBIO": 90.0
+            },
+            "c_prox": 0.9904,
+            "total_score": 516.386,
+            "score_breakdown": {
+              "base_semantic": 101.75,
+              "archetype_alignment": 516.386,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION",
+              "REPLAYABILITY"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 2,
+            "app_id": 2138090,
+            "name": "Atelier Marie Remake: The Alchemist of Salburg",
+            "release_date": "2023-07-12",
+            "is_free": false,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 89.9,
+            "total_reviews": 296,
+            "raw_steam_tags": [
+              "2D",
+              "3D",
+              "Adventure",
+              "Anime",
+              "Cartoon",
+              "Casual",
+              "Crafting",
+              "Cute",
+              "Exploration",
+              "Fantasy",
+              "Female Protagonist",
+              "Great Soundtrack"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 189.0,
+              "SÁBIO": 135.0
+            },
+            "c_prox": 0.9757,
+            "total_score": 512.098,
+            "score_breakdown": {
+              "base_semantic": 87.75,
+              "archetype_alignment": 512.098,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING",
+              "STRATEGY"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LONG-PLAYTIME",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          },
+          {
+            "rank": 3,
+            "app_id": 866440,
+            "name": "What Never Was",
+            "release_date": "2019-01-11",
+            "is_free": true,
+            "review_score_description": "Very Positive",
+            "pos_ratio_pct": 94.9,
+            "total_reviews": 4861,
+            "raw_steam_tags": [
+              "Adventure",
+              "Atmospheric",
+              "Casual",
+              "Exploration",
+              "Family Friendly",
+              "Fantasy",
+              "Female Protagonist",
+              "First-Person",
+              "Free to Play",
+              "Indie",
+              "Investigation",
+              "Magic"
+            ],
+            "dominant_game_archetype": "EXPLORADOR",
+            "intrinsic_game_archetypes": {
+              "HERÓI": 0.0,
+              "BOBO": 36.0,
+              "EXPLORADOR": 288.0,
+              "SÁBIO": 126.0
+            },
+            "c_prox": 0.9801,
+            "total_score": 480.39,
+            "score_breakdown": {
+              "base_semantic": 102.75,
+              "archetype_alignment": 480.39,
+              "ctg_match": 0.0,
+              "mod_match": 0.0,
+              "positive_filter_bonus": 0.0
+            },
+            "matched_ctg_tags": [
+              "ROLE-PLAYING"
+            ],
+            "matched_mod_tags": [
+              "ACCESSIBILITY",
+              "ATMOSPHERE",
+              "DISCOVERY",
+              "NARRATIVE",
+              "PLANNING",
+              "RELAXATION"
+            ],
+            "matched_positive_filters": [
+              "ACTIVE-UPDATE",
+              "ALL-TIME-REVIEWS",
+              "CURATOR-APPROVED",
+              "HIGH-CRITICAL-ACCLAIM",
+              "HIGH-REVIEW-SCORE",
+              "HIGH-VALUE",
+              "LOW-COMMITMENT",
+              "LOW-DIFFICULTY",
+              "LOW-POPULARITY",
+              "POSITIVE-REVIEWS",
+              "RECENT-REVIEWS",
+              "REVIEW-CREDIBILITY",
+              "REVIEW-QUALITY",
+              "SHORT-PLAYTIME",
+              "TRUSTED-RECOMMENDATIONS",
+              "VERY-POSITIVE-REVIEWS"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

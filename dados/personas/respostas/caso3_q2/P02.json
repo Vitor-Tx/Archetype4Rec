@@ -1,0 +1,162 @@
+{
+  "persona_id": "P02",
+  "questionnaire": "caso3_q2",
+  "ficha_sha256": "543e1024aaf6ec2fac9b18b9126b43239460f8c636c908358452a2d813510b6e",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.827488+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [],
+      "reasoning": "Para mim, errar faz parte da graça quando consigo rir do caos com meus amigos em jogos acessíveis e sem cobrança séria por desempenho."
+    },
+    "2": {
+      "order": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "O que realmente marca minhas noites de jogatina são as risadas, as piadas internas e os momentos caóticos que vivo em chamada de voz com a minha turma."
+    },
+    "3": {
+      "order": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Minha prioridade é sempre reunir a galera em jogos cooperativos, dinâmicos e descomplicados, passando longe de campanhas narrativas densas e solitárias."
+    },
+    "4": {
+      "order": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Adoro jogos com física engraçada e situações absurdas e imprevisíveis que rendem boas gargalhadas, sem precisar investigar mistérios complexos."
+    },
+    "5": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Como costumo pular de um jogo para outro na mesma noite com os amigos, busco sempre novidades parecidas na mesma pegada social ou revisito títulos que a turma já tem."
+    },
+    "6": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Em uma noite livre, quero apenas entrar rápido na partida com os amigos e me divertir imediatamente, sem tutoriais longos ou compromissos extensos."
+    },
+    "7": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        2,
+        4
+      ],
+      "reasoning": "Vivo ligado no que está viralizando nas lives e redes sociais e sou sempre o primeiro a chamar a turma para testar o fenômeno da semana."
+    },
+    "8": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Passo completamente longe de jogos solitários de terror pesado e atmosferas opressivas, pois jogo justamente para relaxar e dar risada em grupo."
+    },
+    "9": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Prefiro descobrir jogos que estejam bombando com uma comunidade ativa e servidores cheios para garantir a diversão com a galera, evitando títulos obscuros."
+    },
+    "10": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Não tenho paciência para ler análises técnicas profundas, então me guio pela aprovação geral da comunidade e pelo burburinho positivo dos jogadores ativos."
+    },
+    "11": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Dou preferência a jogos gratuitos ou com ótimo custo-benefício para facilitar a entrada de toda a turma, mas compro sem hesitar quando um lançamento popular realmente vale a pena."
+    },
+    "12": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "A melhor recomendação para mim é sempre um jogo focado em interação social e cooperação, com mecânicas simples e intuitivas que não exijam treino sério."
+    }
+  },
+  "replay_string": "1:3,4,2,1;2:4,3,2,1!1;3:1,4,2,3!3;4:2,4,3,1!1;5:1,2,3,4!4;6:1,2,3,4!2,3,4;7:1,3,2,4!2,4;8:3,1,2,4!1,2,4;9:1,2,3,4!4;10:1,2,3,4!2,3,4;11:2,1,3,4!1,3,4;12:3,4,2,1!1"
+}

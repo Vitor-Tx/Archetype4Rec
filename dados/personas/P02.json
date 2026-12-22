@@ -1,0 +1,20 @@
+{
+  "persona_id": "P02",
+  "group": "A_PURA",
+  "group_label": "Grupo A (Pura)",
+  "target_archetypes": [
+    "BOBO"
+  ],
+  "archetype_focus_summary": "Diversão social imediata com amigos, humor, caos leve, jogos de festa/esporte/plataforma e comunidades vibrantes.",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "ficha_call_id": "9a931ba0-896b-4394-ae6e-e99aa36a7ab4",
+  "generated_at_utc": "2026-11-16T03:23:37.743929+00:00",
+  "ficha": {
+    "name": "Gabriel Martins (24 anos, Produtor de Eventos e Social Media)",
+    "biography": "Gabriel divide sua rotina agitada entre a produção de eventos e a gestão de redes sociais, fazendo do fim de noite o momento sagrado para reunir a turma em chamadas de voz. Para ele, o videogame funciona como um verdadeiro ponto de encontro social, onde a maior motivação é dar risada, criar piadas internas e viver situações caóticas e imprevisíveis em grupo. Seus gostos giram em torno de jogos de festa, disputas leves de esporte, aventuras de plataforma cooperativas e títulos multiplayer com física engraçada. Sempre ligado no que está viralizando nas transmissões ao vivo e em comunidades vibrantes, ele é o primeiro a convocar os amigos para testar o fenômeno da semana.",
+    "gaming_habits": "Suas sessões acontecem quase sempre acompanhadas de conversas animadas à noite ou nos finais de semana, com foco em diversão imediata e partidas dinâmicas. Ele valoriza mecânicas intuitivas em que qualquer pessoa consiga entrar e jogar em poucos minutos, sem a necessidade de estudar guias ou assistir a tutoriais extensos. Diante de desafios ou derrotas inesperadas, reage com gargalhadas e leva o fracasso na esportiva, priorizando a bagunça divertida acima do desempenho competitivo sério. Costuma pular de um jogo para outro na mesma noite para acompanhar o ritmo e a quantidade de amigos conectados no momento.",
+    "hard_constraints": "Gabriel evita completamente jogos solitários de terror pesado ou experiências opressivas que geram tensão e isolamento em vez de descontração. Ele também rejeita campanhas densas e excessivamente longas para um jogador, especialmente aquelas cheias de textos extensos, sistemas burocráticos ou curvas de aprendizado lentas. Se um título exige muitas horas de dedicação individual antes de permitir a interação com os amigos, ele abandona a ideia rapidamente.",
+    "price_and_review_pref": "Ele dá bastante preferência a jogos gratuitos ou títulos pagos com preços acessíveis e pacotes para vários jogadores, já que isso facilita convencer toda a turma a entrar na brincadeira ao mesmo tempo. Ainda assim, compra jogos pagos sem pensar duas vezes quando o lançamento está em alta, com servidores cheios e excelente recepção popular. Em vez de ler análises técnicas profundas, ele se guia pelo burburinho da comunidade, vídeos curtos de momentos engraçados e a aprovação geral dos jogadores ativos."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "persona_id": "P01",
+  "questionnaire": "caso3_q3",
+  "ficha_sha256": "55268143560d65490613309a2ece3a5b8b1821f92eea14f36d67f75abec3c68a",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.826362+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        2,
+        4
+      ],
+      "reasoning": "Busco jogos com grandes conflitos e desafios intensos de superação, rejeitando experiências lentas ou puramente contemplativas."
+    },
+    "2": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Quando encontro um jogo com mecânicas excelentes, dedico horas para dominar todas as suas possibilidades ou busco logo outro desafio de adrenalina semelhante."
+    },
+    "3": {
+      "order": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Mesmo com a rotina intensa na engenharia, priorizo tanto partidas rápidas de ação direta quanto sessões longas dedicadas a aprimorar minha habilidade manual."
+    },
+    "4": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Minha maior satisfação é estudar sistemas de controle complexos e treinar técnicas exigentes por horas até atingir a maestria mecânica."
+    },
+    "5": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        3,
+        4
+      ],
+      "reasoning": "Prefiro ir direto para o confronto competitivo de alta tensão e não tenho paciência para jogos casuais sem pressão ou narrativas lentas."
+    },
+    "6": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Abandono nos primeiros minutos qualquer jogo lento, contemplativo ou que demore a apresentar combates exigentes e ação constante."
+    },
+    "7": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Valorizo títulos sólidos, bem otimizados e com comunidade competitiva ativa, onde a precisão dos controles já foi comprovada."
+    },
+    "8": {
+      "order": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "annulled": [
+        3,
+        4
+      ],
+      "reasoning": "Diante de um desafio punitivo ou oponente superior, insisto, analiso meus erros e treino até superar a dificuldade na pura habilidade."
+    },
+    "9": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Costumo consultar análises de quem compartilha meu foco em desempenho técnico, otimização e responsividade dos controles antes de decidir."
+    },
+    "10": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Dou preferência a títulos consagrados e com aprovação sólida da comunidade, garantindo que entreguem alto nível competitivo e controles precisos."
+    },
+    "11": {
+      "order": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "annulled": [],
+      "reasoning": "Não me importo de pagar caro em lançamentos ou edições completas quando tenho certeza de que entregam ação visceral e excelência mecânica."
+    },
+    "12": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Qualquer recomendação ideal para mim precisa exigir reflexos apurados, precisão e persistência, passando longe de passatempos casuais sem esforço."
+    }
+  },
+  "replay_string": "1:1,3,2,4!2,4;2:1,2,3,4!4;3:1,2,4,3;4:2,1,3,4!1,3,4;5:2,1,3,4!3,4;6:4,1,2,3!1,2,3;7:2,1,3,4!4;8:1,2,4,3!4,3;9:3,1,2,4!1,2,4;10:1,2,3,4!2,3,4;11:4,1,3,2;12:1,3,2,4!4"
+}

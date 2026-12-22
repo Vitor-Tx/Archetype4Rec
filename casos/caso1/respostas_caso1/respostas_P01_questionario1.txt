@@ -1,0 +1,15 @@
+Persona: P01 — Rafael Oliveira (28 anos, Engenheiro de Automação)
+Questionário respondido: questionario1.txt
+
+C
+A
+A
+A
+C
+D
+C
+A
+A
+C
+B
+A

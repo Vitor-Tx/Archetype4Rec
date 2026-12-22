@@ -1,0 +1,166 @@
+{
+  "persona_id": "P01",
+  "questionnaire": "caso3_q2",
+  "ficha_sha256": "55268143560d65490613309a2ece3a5b8b1821f92eea14f36d67f75abec3c68a",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.825118+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        3,
+        4
+      ],
+      "reasoning": "Quando encontro um desafio punitivo ou um adversário superior, treino por horas e estudo meus erros pela satisfação de alcançar o domínio mecânico completo."
+    },
+    "2": {
+      "order": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "O que realmente marca minha memória é a sensação de vitória após superar um desafio extremo que exigiu reflexos apurados e muita dedicação."
+    },
+    "3": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        3,
+        4
+      ],
+      "reasoning": "Busco sempre combates intensos e frenéticos que coloquem minha velocidade de reação e habilidade individual à prova a todo instante."
+    },
+    "4": {
+      "order": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "annulled": [
+        1,
+        3
+      ],
+      "reasoning": "Prefiro ir direto para a ação em ritmo acelerado, guiado pelo instinto e pelos reflexos, sem perder tempo com caminhadas contemplativas ou mistérios lentos."
+    },
+    "5": {
+      "order": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Mesmo quando quero variar, mantenho o foco em títulos de ação, tiro ou luta competitiva que tragam novas mecânicas complexas para dominar."
+    },
+    "6": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Com uma noite inteira livre, prefiro mergulhar a fundo em uma experiência exigente onde eu possa treinar mecânicas por horas e sentir a evolução constante da minha habilidade."
+    },
+    "7": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Costumo verificar análises técnicas e a opinião de jogadores veteranos sobre títulos populares para garantir que entreguem alto nível competitivo e controles sólidos."
+    },
+    "8": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Abandono nos primeiros minutos qualquer jogo lento, contemplativo ou que demore a apresentar combates exigentes e ação de verdade."
+    },
+    "9": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Dou preferência a títulos sólidos, bem avaliados e com uma comunidade ativa e competitiva que garanta partidas de alto nível."
+    },
+    "10": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Leio análises detalhadas para ter certeza de que o jogo é bem otimizado, consistente e possui controles altamente responsivos antes de comprar."
+    },
+    "11": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Não me importo de pagar caro em lançamentos ou edições completas, desde que o título entregue exatamente a ação visceral e a maestria mecânica que procuro."
+    },
+    "12": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "A recomendação ideal para mim precisa exigir foco absoluto, precisão nos controles e evolução constante dos meus reflexos, longe de qualquer proposta casual."
+    }
+  },
+  "replay_string": "1:1,2,3,4!3,4;2:2,4,3,1!1;3:2,1,3,4!3,4;4:4,2,1,3!1,3;5:1,2,4,3!3;6:2,1,3,4!1,3,4;7:3,1,2,4!4;8:4,1,2,3!1,2,3;9:2,1,3,4!4;10:2,1,3,4!1,3,4;11:4,1,2,3!1,2,3;12:1,3,2,4!4"
+}

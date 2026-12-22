@@ -1,0 +1,165 @@
+{
+  "persona_id": "P02",
+  "questionnaire": "caso3_q1",
+  "ficha_sha256": "543e1024aaf6ec2fac9b18b9126b43239460f8c636c908358452a2d813510b6e",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "answers_call_id": "88895ea6-82c8-477b-aae9-2ae574bdfc7f",
+  "generated_at_utc": "2026-11-16T03:23:37.743929+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Fim de noite é sagrado para juntar a galera na chamada de voz e curtir partidas agitadas, passando longe de jogos melancólicos ou solitários."
+    },
+    "2": {
+      "order": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Minha maior motivação é dar risada com física maluca e situações caóticas em grupo, evitando totalmente climas introspectivos e pesados."
+    },
+    "3": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Vivo ligado no que está viralizando nas lives e adoro entrar em jogos populares com servidores cheios e comunidades vibrantes."
+    },
+    "4": {
+      "order": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Busco diversão imediata para já convocar os amigos na mesma noite, sem paciência para planejamentos lentos."
+    },
+    "5": {
+      "order": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Costumo pular de um jogo para outro na mesma noite para manter a energia da turma lá em cima, buscando sempre a mesma vibe divertida ou o próximo fenômeno."
+    },
+    "6": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Se o jogo está viralizando nas redes e todo mundo está comentando, sou o primeiro a chamar a turma para testar o fenômeno da semana!"
+    },
+    "7": {
+      "order": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Quando dá tudo errado na partida, eu caio na gargalhada e levo na esportiva, sem ficar horas travado tentando vencer a sério."
+    },
+    "8": {
+      "order": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Fujo completamente de jogos de terror pesado ou experiências opressivas que geram tensão e isolamento em vez de descontração."
+    },
+    "9": {
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "annulled": [
+        1,
+        2
+      ],
+      "reasoning": "Para mim o videogame é um ponto de encontro social com os amigos, então passo longe de campanhas densas cheias de texto ou mecânicas complicadas."
+    },
+    "10": {
+      "order": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Não leio análises técnicas longas, mas me guio bastante pela aprovação geral dos jogadores ativos e pela recepção popular da comunidade."
+    },
+    "11": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "Embora eu curta jogos gratuitos ou pacotes baratos para a turma, compro jogos pagos sem pensar duas vezes quando o lançamento está em alta e cheio de gente jogando."
+    },
+    "12": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Quero uma experiência social e intuitiva para entrar, jogar em poucos minutos e dar boas risadas com a galera sem precisar treinar habilidades sérias."
+    }
+  },
+  "replay_string": "1:1,2,4,3!3;2:3,1,4,2!2;3:1,2,3,4!4;4:1,4,3,2!2;5:2,3,1,4!4;6:1,2,3,4!2,3,4;7:3,2,4,1!1;8:3,4,1,2!4,1,2;9:4,3,1,2!1,2;10:1,3,2,4!3,2,4;11:4,1,2,3!1,2,3;12:3,4,2,1!1"
+}

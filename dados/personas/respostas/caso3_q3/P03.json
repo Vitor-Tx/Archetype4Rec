@@ -1,0 +1,164 @@
+{
+  "persona_id": "P03",
+  "questionnaire": "caso3_q3",
+  "ficha_sha256": "fce74bcea8396d34141130073045e0d51a90b1a93a7cc287bde8c1ed3989e921",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.829468+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Nada me fascina mais do que anotar pistas no meu caderno e desvendar mistérios densos ou apreciar uma atmosfera contemplativa no meu próprio ritmo."
+    },
+    "2": {
+      "order": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Quando um universo me cativa profundamente, gosto de dedicar semanas a ele até explorar cada detalhe oculto e compreender todas as suas camadas antes de dar uma pausa para absorver a obra."
+    },
+    "3": {
+      "order": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "annulled": [
+        1,
+        4
+      ],
+      "reasoning": "Prefiro sessões noturnas longas e imersivas dedicadas a apenas um título por vez ao longo de semanas, rejeitando partidas rápidas e fragmentadas."
+    },
+    "4": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Minha maior motivação é a descoberta solitária, vasculhando cantos remotos do cenário e lendo cada diário ou carta para compreender a história daquele mundo."
+    },
+    "5": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1,
+        2
+      ],
+      "reasoning": "Encaro os jogos como extensão da literatura e do cinema de arte, buscando universos narrativos densos e reflexivos que eu possa vivenciar sem pressa ou confrontos frenéticos."
+    },
+    "6": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Rejeito completamente modalidades multiplayer competitivas e disputas diretas contra outras pessoas que quebram minha concentração e imersão."
+    },
+    "7": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Tenho forte predileção por obras autorais e independentes reconhecidas por sua qualidade artística, escrita refinada e identidade estética, passando longe de jogos focados em popularidade online."
+    },
+    "8": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Diante de enigmas complexos, prefiro observar o ambiente com paciência e testar hipóteses por conta própria, recusando-me a usar guias ou atalhos para não estragar a descoberta."
+    },
+    "9": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Valorizo análises aprofundadas da crítica especializada e ensaios que discutam a qualidade da escrita e da ambientação com critérios artísticos alinhados aos meus."
+    },
+    "10": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Confio muito mais em ensaios e curadores especializados que avaliam a proposta estética e narrativa de uma obra do que em avaliações isoladas ou no consenso superficial."
+    },
+    "11": {
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Não me importo de pagar o valor cheio no lançamento por jogos pagos completos e autorais que prometam uma experiência marcante, e desconfio de títulos gratuitos com microtransações."
+    },
+    "12": {
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "annulled": [
+        1,
+        3
+      ],
+      "reasoning": "Busco propostas criativas e autorais que ampliem meu repertório artístico e literário em uma jornada solitária, sem interesse em experiências multiplayer ou desafios de reflexo puro."
+    }
+  },
+  "replay_string": "1:2,4,1,3!3;2:1,4,2,3;3:2,3,4,1!4,1;4:3,1,2,4!1,2,4;5:3,4,2,1!2,1;6:1,2,3,4!2,3,4;7:3,4,2,1!1;8:2,1,3,4!4;9:3,1,2,4!1,2,4;10:3,1,2,4!1,2,4;11:4,3,1,2!2;12:2,4,1,3!1,3"
+}

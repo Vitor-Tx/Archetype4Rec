@@ -1,0 +1,20 @@
+{
+  "persona_id": "P03",
+  "group": "A_PURA",
+  "group_label": "Grupo A (Pura)",
+  "target_archetypes": [
+    "EXPLORADOR"
+  ],
+  "archetype_focus_summary": "Imersão atmosférica, RPG/sobrevivência/mistério, narrativa densa, exploração de mundos ricos e descoberta de segredos.",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "ficha_call_id": "0de051e3-14ec-48a1-9f5f-70c560b252cd",
+  "generated_at_utc": "2026-11-16T03:23:37.743929+00:00",
+  "ficha": {
+    "name": "Marina Alcântara (31 anos, Tradutora Literária e Revisora)",
+    "biography": "Marina trabalha de casa traduzindo romances e ensaios, o que lhe permite organizar sua rotina de forma silenciosa e reservada ao final da tarde e durante a noite. Para ela, os jogos digitais são uma extensão da literatura e do cinema de arte, servindo como refúgios de imersão onde pode vivenciar narrativas densas e mundos carregados de atmosfera. Ela tem forte predileção por títulos de mistério, sobrevivência e interpretação de papéis que constroem universos coesos, repletos de segredos ocultos nas entrelinhas do cenário. Sua maior motivação ao iniciar uma jornada virtual é o sentimento de descoberta solitária e a possibilidade de desvendar histórias profundas e contemplativas no seu próprio tempo.",
+    "gaming_habits": "Suas sessões costumam ser longas e imersivas, sempre com fones de ouvido de boa qualidade e as luzes do quarto apagadas para absorver cada detalhe da trilha sonora e da direção de arte. Ela joga em um ritmo calmo e atento, fazendo questão de ler todos os diários, cartas e fragmentos de história espalhados pelo caminho, além de vasculhar cantos remotos do mapa que a maioria das pessoas ignora. Diante de enigmas complexos ou situações difíceis de sobrevivência, prefere observar o ambiente com paciência e testar hipóteses por conta própria, recusando-se a consultar guias na internet para não estragar a surpresa. Costuma dedicar-se a apenas um título por vez durante semanas, anotando pistas em um caderno físico até compreender todas as camadas daquele universo.",
+    "hard_constraints": "Ela rejeita completamente jogos focados em disputas diretas contra outras pessoas, arenas de combate frenético ou qualquer modalidade multiplayer competitiva que quebre sua concentração. Também passa longe de títulos barulhentos, superficiais, cheios de avisos piscando na tela ou que apressam o jogador com contagens regressivas artificiais e recompensas caça-níqueis. Se uma obra trata a história apenas como pretexto descartável para a ação repetitiva, ela perde o interesse imediatamente.",
+    "price_and_review_pref": "Marina prefere investir seu dinheiro em jogos pagos completos e autorais, especialmente produções independentes ou projetos com forte identidade artística, desconfiando de títulos gratuitos sustentados por microtransações. Na hora de escolher o que comprar, ela valoriza análises aprofundadas da crítica especializada e ensaios que discutem a qualidade da escrita e da ambientação, mas também confia muito na própria intuição ao avaliar a proposta estética de uma obra. Quando encontra um título que promete uma experiência marcante e intimista, não se importa de pagar o valor cheio no lançamento."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "persona_id": "P04",
+  "group": "A_PURA",
+  "group_label": "Grupo A (Pura)",
+  "target_archetypes": [
+    "SÁBIO"
+  ],
+  "archetype_focus_summary": "Planejamento calmo, gestão de sistemas, simulação/estratégia, rotina relaxante/cozy e tomada de decisão sem pressa.",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "ficha_call_id": "f5108e8a-7c3f-4781-85c7-5f321db1911f",
+  "generated_at_utc": "2026-11-16T03:23:37.743929+00:00",
+  "ficha": {
+    "name": "Eduardo Vasconcelos (37 anos, Engenheiro de Produção)",
+    "biography": "Eduardo tem uma rotina profissional intensa coordenando processos e encontra no computador o seu refúgio noturno para desacelerar a mente em paz. Ele tem verdadeira paixão por construtores de cidades, simuladores de vida aconchegantes e jogos de automação nos quais pode planejar cada detalhe sem nenhum cronômetro rodando contra ele. Sua principal motivação ao jogar é sentir a satisfação tranquila de ver cadeias produtivas funcionando em harmonia ou pequenas comunidades prosperando sob seu cuidado. Para ele, os jogos digitais funcionam como um passatempo meditativo e acolhedor, ideal para encerrar o dia enquanto organiza sistemas complexos no seu próprio compasso.",
+    "gaming_habits": "Costuma jogar cerca de uma a duas horas nas noites de semana e reserva tardes mais longas aos sábados para se dedicar a projetos contínuos em um único título por vez. Seu estilo de sessão é bastante metódico e paciente, fazendo uso constante do recurso de pausa para analisar mapas, calcular rotas de suprimentos e tomar decisões sem pressa. Quando encontra um gargalo logístico ou desafio econômico na partida, ele reage com serenidade e encara a situação como um quebra-cabeça interessante a ser redesenhado com calma. Prefere manter o foco na otimização gradual e na estética das estruturas que constrói, apreciando trilhas sonoras suaves que acompanham seu ritmo contemplativo.",
+    "hard_constraints": "Ele passa longe de jogos de terror, suspense ou qualquer experiência que utilize sustos repentinos e atmosferas de tensão constante. Também rejeita títulos de ação frenética, partidas competitivas ou combates que exijam reflexos rápidos e decisões em frações de segundo. Experiências punitivas que destroem horas de planejamento por conta de um único erro ou que impõem pressão severa de tempo são imediatamente descartadas.",
+    "price_and_review_pref": "Eduardo prefere pagar por jogos completos e bem polidos a perder tempo em títulos gratuitos que apelam para cobranças recorrentes ou limites artificiais de progresso. Antes de comprar qualquer jogo, ele pesquisa com bastante critério a reputação do título, lendo análises longas de outros jogadores para confirmar se os sistemas funcionam bem e se o jogo vale o investimento. Quando a comunidade e os avaliadores de confiança atestam a qualidade e a estabilidade de um bom simulador ou jogo de estratégia, ele adquire o produto com segurança, aproveitando tanto listas de desejos em promoções quanto lançamentos de estúdios consagrados."
+  }
+}

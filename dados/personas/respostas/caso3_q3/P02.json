@@ -1,0 +1,157 @@
+{
+  "persona_id": "P02",
+  "questionnaire": "caso3_q3",
+  "ficha_sha256": "543e1024aaf6ec2fac9b18b9126b43239460f8c636c908358452a2d813510b6e",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.827913+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "annulled": [],
+      "reasoning": "Meu maior objetivo ao jogar é dar boas risadas com os amigos em situações caóticas, imprevisíveis e cheias de física engraçada."
+    },
+    "2": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [],
+      "reasoning": "Estou sempre atrás do próximo fenômeno divertido da semana que mantenha a mesma energia caótica e animada para jogar com a minha turma."
+    },
+    "3": {
+      "order": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Costumo pular de um jogo para outro na mesma noite conforme a quantidade de amigos online, buscando partidas rápidas e intuitivas sem compromissos longos."
+    },
+    "4": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "O videogame para mim é um ponto de encontro social no fim da noite, então só perco a noção da hora quando estou interagindo e rindo em grupo."
+    },
+    "5": {
+      "order": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Prefiro ambientes movimentados e cooperativos cheios de imprevisibilidade e descontração, passando longe de narrativas densas e existenciais."
+    },
+    "6": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Evito completamente jogos de terror pesado ou experiências opressivas que geram tensão e isolamento em vez de diversão e descontração com os amigos."
+    },
+    "7": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Adoro entrar no que está viralizando nas lives e comunidades vibrantes, garantindo servidores cheios para convocar toda a galera."
+    },
+    "8": {
+      "order": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Levo qualquer derrota na esportiva e com gargalhadas, pois priorizo a bagunça divertida em grupo acima de qualquer desempenho sério ou estudo de guias."
+    },
+    "9": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Se o jogo está viralizando com muita gente ativa e gerando momentos hilários na comunidade, quero logo testar com meus amigos independentemente das críticas."
+    },
+    "10": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Não leio análises técnicas profundas e prefiro me guiar pela aprovação geral dos jogadores ativos e pelo burburinho positivo da comunidade."
+    },
+    "11": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Dou preferência a jogos gratuitos ou baratos com pacotes para facilitar a entrada de toda a turma, mas compro sem hesitar lançamentos pagos que estão em alta."
+    },
+    "12": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Qualquer recomendação ideal para mim precisa proporcionar momentos compartilhados com meus amigos de um jeito leve, acessível e sem exigir treino ou esforço pesado."
+    }
+  },
+  "replay_string": "1:3,1,4,2;2:2,1,3,4;3:4,1,3,2!2;4:4,1,2,3!1,2,3;5:1,4,2,3!3;6:3,1,2,4!1,2,4;7:1,2,3,4!4;8:3,4,1,2!2;9:1,2,3,4!2,3,4;10:1,2,3,4!2,3,4;11:2,1,4,3;12:3,4,2,1!1"
+}

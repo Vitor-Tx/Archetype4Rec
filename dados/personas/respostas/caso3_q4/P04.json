@@ -1,0 +1,157 @@
+{
+  "persona_id": "P04",
+  "questionnaire": "caso3_q4",
+  "ficha_sha256": "578d3c0754265571b6cb439efd35080ed8f5ab4886ce56f84bb656096cd84cc7",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.831380+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "annulled": [],
+      "reasoning": "Minha maior satisfação ao jogar é organizar e otimizar sistemas complexos e cadeias produtivas funcionando em harmonia no meu próprio ritmo."
+    },
+    "2": {
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Busco no computador um refúgio noturno tranquilo e meditativo para desacelerar após o trabalho, longe de confrontos intensos ou pressão constante."
+    },
+    "3": {
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Encaro gargalos logísticos com serenidade, pausando o jogo para analisar dados, calcular rotas e redesenhar soluções de forma metódica e sem improviso caótico."
+    },
+    "4": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Costumo pesquisar com critério e ler análises detalhadas de avaliadores e jogadores de confiança para ter certeza da qualidade dos sistemas antes de comprar."
+    },
+    "5": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Prefiro universos acolhedores e contemplativos onde posso cuidar da estética das minhas construções ao som de uma trilha sonora suave."
+    },
+    "6": {
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "annulled": [
+        3
+      ],
+      "reasoning": "Como sou fiel à minha paixão por construtores de cidades, automação e simuladores aconchegantes, prefiro buscar novos títulos que mantenham essa mesma essência."
+    },
+    "7": {
+      "order": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Priorizo simuladores e jogos de estratégia bem polidos, consolidados e com estabilidade comprovada pela comunidade."
+    },
+    "8": {
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Gosto de me dedicar a um único título por vez como um projeto contínuo de longo prazo, avançando gradualmente nas noites de semana e tardes de sábado."
+    },
+    "9": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Passo longe de qualquer jogo de terror, suspense ou tensão psicológica constante, pois jogo justamente para relaxar a mente em paz."
+    },
+    "10": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Confiar em uma recomendação exige ler análises bem fundamentadas que comprovem que as mecânicas e sistemas do jogo funcionam de forma sólida."
+    },
+    "11": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Prefiro pagar por um jogo completo, estável e de qualidade comprovada que justifique o investimento a perder tempo em experiências gratuitas limitadas."
+    },
+    "12": {
+      "order": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "annulled": [],
+      "reasoning": "Minha principal expectativa é sempre encontrar uma experiência agradável e acolhedora para aproveitar meus momentos de descanso enquanto planejo sistemas com calma."
+    }
+  },
+  "replay_string": "1:2,3,1,4;2:4,3,1,2!2;3:2,4,1,3!3;4:3,1,2,4!1,2,4;5:4,1,2,3!3;6:2,1,4,3!3;7:2,3,1,4!4;8:2,4,1,3;9:3,1,2,4!1,2,4;10:2,1,3,4!1,3,4;11:1,2,3,4!2,3,4;12:4,1,3,2"
+}

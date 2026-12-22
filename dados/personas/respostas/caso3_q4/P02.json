@@ -1,0 +1,165 @@
+{
+  "persona_id": "P02",
+  "questionnaire": "caso3_q4",
+  "ficha_sha256": "543e1024aaf6ec2fac9b18b9126b43239460f8c636c908358452a2d813510b6e",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.828317+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "annulled": [
+        1,
+        2
+      ],
+      "reasoning": "Para mim, o videogame é um ponto de encontro social para rir e viver situações caóticas com os amigos, então passo longe de campanhas longas ou sistemas complexos."
+    },
+    "2": {
+      "order": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "annulled": [
+        2,
+        3
+      ],
+      "reasoning": "Depois de um dia agitado de trabalho, só quero uma aventura leve e descontraída para dar risada com a galera na chamada de voz, sem tensão ou introspecção solitária."
+    },
+    "3": {
+      "order": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Levo qualquer derrota na esportiva e prefiro improvisar na bagunça para dar gargalhadas com a turma em vez de ficar estudando guias ou tutoriais."
+    },
+    "4": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Estou sempre ligado no que está viralizando nas lives e nas comunidades para convocar meus amigos e testar o fenômeno da semana."
+    },
+    "5": {
+      "order": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Adoro jogos com visual extravagante, física engraçada e situações imprevisíveis que rendem boas piadas internas com o grupo."
+    },
+    "6": {
+      "order": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Costumo pular rapidamente para outro jogo parecido que mantenha a diversão e acompanhe o ritmo dos amigos conectados, sem ficar preso explorando tudo sozinho."
+    },
+    "7": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Minha prioridade é escolher jogos com comunidades ativas e servidores cheios para garantir a interação e a festa com toda a turma."
+    },
+    "8": {
+      "order": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Preciso de partidas dinâmicas e intuitivas para entrar e jogar em poucos minutos à noite, rejeitando jogos que pareçam um projeto longo e burocrático."
+    },
+    "9": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Evito completamente jogos solitários de terror pesado ou experiências opressivas que geram medo, tensão e isolamento em vez de descontração."
+    },
+    "10": {
+      "order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "annulled": [
+        2,
+        3,
+        4
+      ],
+      "reasoning": "Em vez de ler análises técnicas profundas, me guio pelo burburinho da comunidade e pela aprovação geral dos jogadores ativos."
+    },
+    "11": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Avalio cada caso pensando na turma: gosto muito de jogos gratuitos ou baratos para facilitar a entrada de todos, mas compro lançamentos pagos na hora quando estão em alta."
+    },
+    "12": {
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Minha maior expectativa é sempre reunir os amigos para cooperar, interagir e compartilhar momentos divertidos e acessíveis sem cobrança por desempenho."
+    }
+  },
+  "replay_string": "1:4,3,1,2!1,2;2:1,4,2,3!2,3;3:3,4,1,2!2;4:1,2,3,4!2,3,4;5:3,4,1,2!2;6:2,3,4,1!1;7:1,2,3,4!4;8:1,3,4,2!2;9:3,1,2,4!1,2,4;10:1,2,3,4!2,3,4;11:3,1,2,4!1,2,4;12:3,4,2,1!1"
+}

@@ -1,0 +1,155 @@
+{
+  "persona_id": "P04",
+  "questionnaire": "caso3_q2",
+  "ficha_sha256": "578d3c0754265571b6cb439efd35080ed8f5ab4886ce56f84bb656096cd84cc7",
+  "provider_generated": "gemini",
+  "model_generated": "gemini-4-argon (high, stateless-isolated)",
+  "generated_at_utc": "2026-11-22T02:28:56.830423+00:00",
+  "questionnaire_responses": {
+    "1": {
+      "order": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "annulled": [
+        1
+      ],
+      "reasoning": "Encaro gargalos e problemas como quebra-cabeças que posso redesenhar com calma e sem pressão, rejeitando desafios punitivos ou excessivamente exigentes."
+    },
+    "2": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [],
+      "reasoning": "O que mais me marca é a liberdade de planejar, construir e cuidar de comunidades ou sistemas funcionando em harmonia no meu próprio ritmo."
+    },
+    "3": {
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "annulled": [
+        2
+      ],
+      "reasoning": "Busco sempre experiências acolhedoras e sem cronômetros ou cobranças de desempenho, passando longe de combates intensos e ação frenética."
+    },
+    "4": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Adoro ambientes tranquilos onde posso observar a rotina e o crescimento gradual do mundo com paciência, sem agir no atropelo ou no instinto."
+    },
+    "5": {
+      "order": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Quando quero variar, prefiro buscar novos títulos dentro dos gêneros de construção, simulação e automação que já me trazem paz ou revisitar projetos anteriores."
+    },
+    "6": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Quando tenho bastante tempo livre, gosto de mergulhar em um único projeto contínuo de longo prazo para planejar e otimizar cada detalhe com calma."
+    },
+    "7": {
+      "order": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "annulled": [
+        4
+      ],
+      "reasoning": "Antes de me interessar por qualquer jogo comentado, verifico se avaliadores de confiança e análises criteriosas confirmam a estabilidade e a qualidade do título."
+    },
+    "8": {
+      "order": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "annulled": [
+        1,
+        2,
+        4
+      ],
+      "reasoning": "Como uso o computador para desacelerar a mente à noite, abandono imediatamente qualquer jogo com atmosfera de terror, suspense ou tensão constante."
+    },
+    "9": {
+      "order": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "annulled": [],
+      "reasoning": "Valorizo produções bem polidas, estáveis e com avaliações positivas consistentes, além de apreciar uma boa estética nas estruturas e trilhas suaves."
+    },
+    "10": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Faço questão de ler análises longas e detalhadas de outros jogadores para ter certeza de que os sistemas funcionam bem antes de investir meu dinheiro."
+    },
+    "11": {
+      "order": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "annulled": [
+        1,
+        3,
+        4
+      ],
+      "reasoning": "Prefiro pagar por jogos completos e bem polidos quando a qualidade e o retorno do investimento são comprovados, evitando títulos gratuitos com cobranças recorrentes."
+    },
+    "12": {
+      "order": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "annulled": [],
+      "reasoning": "Após uma rotina intensa na engenharia de produção, procuro acima de tudo um passatempo agradável, meditativo e acolhedor para descansar a mente em paz."
+    }
+  },
+  "replay_string": "1:2,4,3,1!1;2:3,1,2,4;3:4,3,1,2!2;4:3,1,2,4!4;5:1,2,4,3;6:2,1,3,4!1,3,4;7:3,2,1,4!4;8:3,1,2,4!1,2,4;9:2,3,1,4;10:2,1,3,4!1,3,4;11:2,1,3,4!1,3,4;12:4,1,2,3"
+}
