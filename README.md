@@ -184,7 +184,7 @@ O algoritmo usa **só a biblioteca padrão do Python** (lê `.csv` e `.xlsx` sem
 **Requisitos:** Python 3.10 ou mais recente e Git.
 
 ```bash
-git clone https://github.com/Vitor-Tx/Archetype4Rec-anexo.git archetype4rec
+git clone https://github.com/Vitor-Tx/Archetype4Rec.git archetype4rec
 cd archetype4rec
 python3 --version        # precisa ser 3.10 ou mais recente
 ```
